@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>排行榜 · 群英会 MU ONLINE</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div>
+      <h1 data-brand>群英会</h1>
+      <div class="sub" data-subtitle>MU ONLINE · SEASON 6 EPISODE 3</div>
+    </div>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="gameplay.html">玩法</a>
+      <a href="ranking.html">排行</a>
+      <a href="notices.html">公告</a>
+      <a href="download.html">下载</a>
+      <a href="register.html">注册</a>
+    </nav>
+  </header>
+
+  <div class="page-head">
+    <h2>排 行 榜</h2>
+    <p>全服等级排行 · 数据实时读取服务端</p>
+  </div>
+
+  <div id="podium" class="podium" hidden></div>
+
+  <div class="card" style="margin-top:16px">
+    <div id="rank-state" class="muted">正在读取排行榜…</div>
+    <table id="rank-table" hidden>
+      <thead>
+        <tr><th>#</th><th>角色</th><th>职业</th><th>等级</th><th>大师</th><th>转生</th><th>战盟</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <footer class="site" data-footer></footer>
+</div>
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+<script>
+(async () => {
+  const cfg = window.SITE_CONFIG || {};
+  const state = document.getElementById('rank-state');
+  const table = document.getElementById('rank-table');
+  const podium = document.getElementById('podium');
+
+  if (!cfg.apiBase) {
+    state.textContent = '排行榜暂未开放。';
+    return;
+  }
+
+  try {
+    const res = await fetch(cfg.apiBase.replace(/\/$/, '') + '/api/ranking?count=50', { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const rows = await res.json();
+    if (!Array.isArray(rows) || !rows.length) {
+      state.textContent = '暂时还没有排行数据。';
+      return;
+    }
+
+    state.hidden = true;
+    table.hidden = false;
+
+    const tbody = table.querySelector('tbody');
+    rows.forEach(r => {
+      const tr = document.createElement('tr');
+      const cells = [
+        String(r.rank ?? ''),
+        r.name ?? '',
+        r.className ?? '',
+        String(r.level ?? ''),
+        String(r.masterLevel ?? 0),
+        String(r.resets ?? 0),
+        r.guildName || '—'
+      ];
+      cells.forEach((v, i) => {
+        const td = document.createElement('td');
+        td.textContent = v;
+        if (i === 0) td.className = 'rank-no';
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+
+    // 前三名领奖台
+    const top = rows.slice(0, 3);
+    if (top.length) {
+      podium.hidden = false;
+      top.forEach(r => {
+        const box = document.createElement('div');
+        box.className = 'podium-card p' + (r.rank || 0);
+        const no = document.createElement('div');
+        no.className = 'podium-rank';
+        no.textContent = '#' + (r.rank ?? '');
+        const name = document.createElement('div');
+        name.className = 'podium-name';
+        name.textContent = r.name ?? '';
+        const meta = document.createElement('div');
+        meta.className = 'podium-meta';
+        meta.textContent = (r.className || '') + ' · Lv ' + (r.level ?? '') +
+          (r.resets ? ' · ' + r.resets + ' 转' : '');
+        box.append(no, name, meta);
+        podium.appendChild(box);
+      });
+    }
+  } catch (e) {
+    state.textContent = '排行榜读取失败，请稍后再试。';
+  }
+})();
+</script>
+</body>
+</html>
