@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>活动日程 · 群英会 MU ONLINE</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div>
+      <h1 data-brand>群英会</h1>
+      <div class="sub" data-subtitle>MU ONLINE · SEASON 6 EPISODE 3</div>
+    </div>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="gameplay.html">玩法</a>
+      <a href="ranking.html">排行</a>
+      <a href="schedule.html">日程</a>
+      <a href="notices.html">公告</a>
+      <a href="download.html">下载</a>
+      <a href="register.html">注册</a>
+    </nav>
+  </header>
+
+  <div class="page-head">
+    <h2>活 动 日 程</h2>
+    <p>血色城堡 / 恶魔广场 / 混沌城堡 / 幻影寺院 / 入侵 / 狂欢，数据来自服务端</p>
+  </div>
+
+  <div id="schedule-state" class="muted">正在读取日程…</div>
+  <div id="schedule-root"></div>
+
+  <footer class="site" data-footer></footer>
+</div>
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+<script>
+(() => {
+  const cfg = window.SITE_CONFIG || {};
+  const state = document.getElementById('schedule-state');
+  const root = document.getElementById('schedule-root');
+
+  const NAMES = {
+    BloodCastleStartPlugIn: '血色城堡',
+    ChaosCastleStartPlugIn: '混沌城堡',
+    DevilSquareStartPlugIn: '恶魔广场',
+    IllusionTempleStartPlugIn: '幻影寺院',
+    KanturuStartPlugIn: '坎特鲁',
+    'Golden Invasion': '黄金怪入侵',
+    'White Wizard Invasion': '白巫师入侵',
+    'Red Dragon Invasion': '红龙入侵',
+    'Happy Hour': '经验狂欢'
+  };
+
+  const fmt = iso => {
+    const d = new Date(iso);
+    if (isNaN(d)) return iso;
+    const p = n => String(n).padStart(2, '0');
+    return `${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  };
+
+  const rel = iso => {
+    const ms = new Date(iso) - new Date();
+    if (isNaN(ms)) return '';
+    if (ms <= 0) return '进行中';
+    const min = Math.round(ms / 60000);
+    if (min < 60) return min + ' 分钟后';
+    const h = Math.floor(min / 60), m = min % 60;
+    return h + ' 小时' + (m ? ' ' + m + ' 分' : '') + '后';
+  };
+
+  const buildTable = events => {
+    const table = document.createElement('table');
+    const head = document.createElement('tr');
+    ['活动', '开始时间', '倒计时'].forEach(t => {
+      const th = document.createElement('th');
+      th.textContent = t;
+      head.appendChild(th);
+    });
+    table.appendChild(head);
+    events.slice().sort((a, b) => new Date(a.nextStartUtc) - new Date(b.nextStartUtc)).forEach(ev => {
+      const tr = document.createElement('tr');
+      const name = document.createElement('td');
+      name.textContent = NAMES[ev.name] || ev.name;
+      const when = document.createElement('td');
+      when.textContent = fmt(ev.nextStartUtc);
+      const left = document.createElement('td');
+      left.textContent = rel(ev.nextStartUtc);
+      left.className = 'countdown';
+      tr.append(name, when, left);
+      table.appendChild(tr);
+    });
+    return table;
+  };
+
+  if (!cfg.apiBase) { state.textContent = '日程暂未开放。'; return; }
+
+  fetch(cfg.apiBase.replace(/\/$/, '') + '/api/events', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(list => {
+      if (!Array.isArray(list) || !list.length) { state.textContent = '暂无已排期的活动。'; return; }
+      state.hidden = true;
+
+      // 三个游戏服的排期通常完全一致；一致时只显示一张表，避免同一份日程重复三遍
+      const sig = s => (s.events || []).map(e => e.name + '@' + e.nextStartUtc).sort().join('|');
+      const signatures = [...new Set(list.map(sig))];
+      const same = signatures.length === 1;
+
+      (same ? [list[0]] : list).forEach(server => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.marginTop = '16px';
+
+        const h = document.createElement('h3');
+        h.textContent = same ? '全服日程' : (server.serverName || ('服务器 ' + server.serverId));
+        card.appendChild(h);
+
+        if (!(server.events || []).length) {
+          const p = document.createElement('p');
+          p.className = 'muted';
+          p.textContent = '暂无排期。';
+          card.appendChild(p);
+        } else {
+          card.appendChild(buildTable(server.events));
+        }
+        root.appendChild(card);
+      });
+
+      if (same && list.length > 1) {
+        const note = document.createElement('p');
+        note.className = 'muted';
+        note.style.marginTop = '10px';
+        note.textContent = `已合并 ${list.length} 个游戏服：它们的排期完全一致。`;
+        root.appendChild(note);
+      }
+    })
+    .catch(() => { state.textContent = '日程读取失败，请稍后再试。'; });
+})();
+</script>
+</body>
+</html>
