@@ -1,4 +1,5 @@
-// 页面公共逻辑：品牌、导航、公告、在线人数、下载/注册链接。
+// 页面公共逻辑：品牌、导航、公告、服务器状态、下载/注册链接。
+// 注意：本站不展示在线人数，也不从接口读取人数。
 (() => {
   const cfg = window.SITE_CONFIG || {};
 
@@ -93,40 +94,35 @@
       if (target) target.innerHTML = '<p class="muted">暂无公告</p>';
     }
 
-    // 在线人数（需要配置 apiBase）
-    const onlineNodes = document.querySelectorAll('[data-online]');
-    if (cfg.apiBase && onlineNodes.length) {
+    // 服务器状态：只显示「运行中 / 维护中」，不显示任何人数
+    const list = document.querySelector('[data-servers]');
+    if (cfg.apiBase && list) {
       try {
         const response = await fetch(cfg.apiBase.replace(/\/$/, '') + '/api/status', { cache: 'no-store' });
         if (response.ok) {
           const status = await response.json();
-          set('[data-online]', String(status.players ?? 0));
-          const list = document.querySelector('[data-servers]');
-          if (list) {
-            list.innerHTML = '';
-            (status.servers || []).forEach(server => {
-              const row = document.createElement('div');
-              row.style.display = 'flex';
-              row.style.justifyContent = 'space-between';
-              row.style.fontSize = '13px';
-              row.style.padding = '4px 0';
-              row.style.borderTop = '1px dashed #33291a';
-              const name = document.createElement('span');
-              name.textContent = server.name || ('服务器 ' + server.id);
-              const badge = document.createElement('span');
-              badge.className = 'badge' + (server.isOnline ? '' : ' off');
-              badge.textContent = server.isOnline ? ('在线 ' + server.players + '/' + server.maximumPlayers) : '维护中';
-              name.append(badge);
-              row.append(name);
-              list.append(row);
-            });
-          }
+          const servers = Array.isArray(status.servers) ? status.servers : [];
+          list.innerHTML = '';
+          servers.forEach(server => {
+            const row = document.createElement('div');
+            row.style.display = 'flex';
+            row.style.justifyContent = 'space-between';
+            row.style.fontSize = '13px';
+            row.style.padding = '4px 0';
+            row.style.borderTop = '1px dashed #33291a';
+            const name = document.createElement('span');
+            name.textContent = server.name || ('服务器 ' + server.id);
+            const badge = document.createElement('span');
+            badge.className = 'badge' + (server.isOnline ? '' : ' off');
+            badge.textContent = server.isOnline ? '运行中' : '维护中';
+            row.append(name, badge);
+            list.append(row);
+          });
+          if (!servers.length) list.innerHTML = '<p class="muted">暂无服务器信息</p>';
           return;
         }
       } catch { }
-      set('[data-online]', '–');
-    } else if (onlineNodes.length) {
-      set('[data-online]', '—');
+      list.innerHTML = '<p class="muted">状态获取失败</p>';
     }
   });
 })();

@@ -15,7 +15,8 @@ window.SITE_CONFIG = {
 
   // 注册服务地址，例如 "http://1.2.3.4:8090" 或 "https://reg.example.com"；留空则显示“请联系管理员开号”。
   registerUrl: "https://rpm-picks-conservative-stamp.trycloudflare.com/",
-  // 在线人数接口的根地址，通常和 registerUrl 相同；留空则不显示在线人数。
+  // 状态接口的根地址，通常和 registerUrl 相同。
+  // 只用于显示「运行中 / 维护中」，**本站不显示、也不读取在线人数**。
   apiBase: "https://rpm-picks-conservative-stamp.trycloudflare.com",
 
   // 页脚信息
