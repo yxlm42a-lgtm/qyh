@@ -6,7 +6,7 @@ window.SITE_CONFIG = {
 
   // 客户端下载地址：建议用 GitHub Release 的资产直链（单个文件最大 2 GB）。
   // 也支持网盘链接，但网盘通常需要登录，体验差一些。
-  downloadUrl: "https://github.com/yxlm42a-lgtm/qyh/releases/download/client-1.0.1/client-1.0.1.zip",
+  downloadUrl: "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.1/client-1.0.1.zip",
   // 备用下载地址（网盘 / QQ 群文件），留空则不显示。
   downloadUrlBackup: "",
   // 客户端的版本号与大小，显示在下载按钮下面，留空可隐藏。

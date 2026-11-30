@@ -1,6 +1,6 @@
 {
   "version": "1.0.1",
-  "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/client-1.0.1/client-1.0.1.zip",
+  "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.1/client-1.0.1.zip",
   "sha256": "f5d6dd396e0d4c7852ef806009856c29d9f09aa15390c7dd192cc5f39ff9b85b",
   "size": 576309651,
   "notes": "1.0.1：新增随从第 13 格；称号页可申请、装备与卸下；登录器点击连接自动检查更新（带进度窗口）；中文界面与提示修复。"
