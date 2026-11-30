@@ -6,18 +6,19 @@ window.SITE_CONFIG = {
 
   // 客户端下载地址：建议用 GitHub Release 的资产直链（单个文件最大 2 GB）。
   // 也支持网盘链接，但网盘通常需要登录，体验差一些。
-  downloadUrl: "https://github.com/yxlm42a-lgtm/qyh/releases/download/client-1.0.0/client-1.0.0.zip",
+  downloadUrl: "https://github.com/yxlm42a-lgtm/qyh/releases/download/client-1.0.1/client-1.0.1.zip",
   // 备用下载地址（网盘 / QQ 群文件），留空则不显示。
   downloadUrlBackup: "",
   // 客户端的版本号与大小，显示在下载按钮下面，留空可隐藏。
-  clientVersion: "1.0.0",
-  clientSize: "（约 520 MB）",
+  clientVersion: "1.0.1",
+  clientSize: "（约 550 MB）",
 
   // 注册服务地址，例如 "http://1.2.3.4:8090" 或 "https://reg.example.com"；留空则显示“请联系管理员开号”。
-  registerUrl: "https://rpm-picks-conservative-stamp.trycloudflare.com/",
+  // 2026-11-30：原临时隧道地址已失效，先留空；拿到固定域名或新隧道后再填。
+  registerUrl: "",
   // 状态接口的根地址，通常和 registerUrl 相同。
   // 只用于显示「运行中 / 维护中」，**本站不显示、也不读取在线人数**。
-  apiBase: "https://rpm-picks-conservative-stamp.trycloudflare.com",
+  apiBase: "",
 
   // 页脚信息
   qqGroup: "",
