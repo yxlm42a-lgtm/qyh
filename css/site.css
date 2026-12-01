@@ -532,3 +532,6 @@ footer.site {
   td:first-child { width: 38%; }
   .btn { padding: 12px 22px; font-size: 13px; }
 }
+
+/* Callout for hard requirements, e.g. the 10-reset gate on title applications. */
+.card b.hl { color: var(--gold-2); font-weight: 700; }
