@@ -13,9 +13,9 @@ window.SITE_CONFIG = {
   clientVersion: "1.0.3.1",
   clientSize: "（约 536 MB）",
 
-  // 注册服务地址，例如 "http://1.2.3.4:8090" 或 "https://reg.example.com"；留空则显示“请联系管理员开号”。
-  // 2026-11-30：原临时隧道地址已失效，先留空；拿到固定域名或新隧道后再填。
-  registerUrl: "",
+  // 注册服务地址（PublicRegistration，部署在 VPS 的 8090）；留空则显示“请联系管理员开号”。
+  // 管理后台 5000 仍然只监听 127.0.0.1，玩家只接触这个 8090 注册入口。
+  registerUrl: "http://51.68.189.241:8090/register.html",
   // 状态接口的根地址，通常和 registerUrl 相同。
   // 只用于显示「运行中 / 维护中」，**本站不显示、也不读取在线人数**。
   apiBase: "",
