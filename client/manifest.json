@@ -1,7 +1,7 @@
 {
   "version": "1.0.3",
   "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.3/client-1.0.3.zip",
-  "sha256": "29adec6ee58dba3adc4d807f58041bb1b224e53b1986ad5b016b0823aed4a552",
-  "size": 558969168,
+  "sha256": "5cdaad86845bb2244fc1c280e3ff32524c86bef6ec7497e4576c0c2b98b030d7",
+  "size": 558969007,
   "notes": "1.0.3：药水统一为 30% 恢复，大药水 500/瓶；创造宝石卖 NPC/幻影商店每个 100 积分；出怪密度 x3、7x7 随机；卓越掉落最多 6 条（AddChance 0.07），商店卓越最多 2 条；六页仓库、4 页背包；转生保留 100 点；Boss/入侵中文播报。"
 }
