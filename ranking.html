@@ -1,38 +1,104 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>排行榜 · 群英会 MU ONLINE</title>
+<meta name="description" content="群英会 MU ONLINE 全服排行榜：等级、大师、转生、战盟。数据直接读取服务端，当前尚未开放时保持空状态。">
+<meta name="keywords" content="群英会,MU ONLINE,奇迹MU,MU私服,Season 6 Episode 3,S6E3,海外华人,长期服,排行榜,等级排行">
+<meta name="theme-color" content="#070A10">
+<link rel="canonical" href="https://yxlm42a-lgtm.github.io/qyh/ranking.html">
+<link rel="icon" href="assets/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="群英会 MU ONLINE">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="排行榜 · 群英会 MU ONLINE">
+<meta property="og:description" content="群英会 MU ONLINE 全服排行榜：等级、大师、转生、战盟。数据直接读取服务端，当前尚未开放时保持空状态。">
+<meta property="og:url" content="https://yxlm42a-lgtm.github.io/qyh/ranking.html">
+<meta property="og:image" content="https://yxlm42a-lgtm.github.io/qyh/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="排行榜 · 群英会 MU ONLINE">
+<meta name="twitter:description" content="群英会 MU ONLINE 全服排行榜：等级、大师、转生、战盟。数据直接读取服务端，当前尚未开放时保持空状态。">
+<meta name="twitter:image" content="https://yxlm42a-lgtm.github.io/qyh/assets/og-image.jpg">
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
 </head>
 <body>
-<div class="wrap">
-  <header class="site">
-    <div>
-      <h1 data-brand>群英会</h1>
-      <div class="sub" data-subtitle>MU ONLINE · SEASON 6 EPISODE 3</div>
-    </div>
-    <nav>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-growth" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.9L7 22l5-3 5 3-1.2-8.1"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v4c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 14v3c0 1.7 2.7 3 6 3s6-1.3 6-3v-4"/><ellipse cx="15" cy="13" rx="6" ry="3"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6l-6 10a1 1 0 0 0 .9 1.5h14.2A1 1 0 0 0 20 19L14 9V3"/><path d="M7.5 15h9"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="6" cy="10" r="2"/><circle cx="10" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><circle cx="18.5" cy="10" r="2"/><path d="M12.3 11c-3 0-5.3 2.2-5.3 4.9 0 2 1.6 3.1 3.4 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c1.8 0 3.4-1.1 3.4-3.1 0-2.7-2.3-4.9-5.3-4.9Z"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 6H5v2a3 3 0 0 0 3 3"/><path d="M16 6h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4"/><path d="M9 21h6"/><path d="M10 17h4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.6-4L4 9"/><path d="M4 4v5h5"/><path d="M4 13a8 8 0 0 0 14.6 4L20 15"/><path d="M20 20v-5h-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M4 19h16"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7V5Z"/></symbol>
+  <symbol id="i-wing" viewBox="0 0 24 24"><path d="M3 19c6-.6 9.4-3.6 10.8-9 .4 3.2-.4 5.7-2.2 7.6 3.9-.7 6-3.5 6.4-8.2 2.4 4.5 1 9.4-3.4 12.1H3Z"/><path d="M13.8 10c.3 2 .1 3.7-.6 5.2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l3 6-9 12L3 9l3-6Z"/><path d="M3 9h18"/><path d="M9 3l3 6 3-6"/><path d="M9 9l3 12 3-12"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></symbol>
+</svg>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-head" id="siteHead">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="群英会 MU ONLINE 首页">
+      <span class="brand-mark" aria-hidden="true"><span>群</span></span>
+      <span class="brand-text">
+        <strong>群英会</strong>
+        <em>MU ONLINE · S6E3</em>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="主导航">
       <a href="index.html">首页</a>
       <a href="gameplay.html">玩法</a>
-      <a href="ranking.html">排行</a>
+      <a href="ranking.html" class="is-active" aria-current="page">排行</a>
       <a href="schedule.html">日程</a>
       <a href="notices.html">公告</a>
-      <a href="download.html">下载</a>
-      <a href="register.html">注册</a>
+      <a href="download.html" class="nav-dl">下载</a>
+      <a href="register.html" class="nav-reg">注册</a>
     </nav>
-  </header>
 
-  <div class="page-head">
-    <h2>排 行 榜</h2>
-    <p>全服等级排行 · 数据实时读取服务端</p>
+    <a class="head-reg" href="register.html">注册账号</a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
   </div>
-
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">RANKING</p>
+      <h1 class="page-title">排行榜</h1>
+      <p class="page-sub">全服等级排行 · 数据实时读取服务端</p>
+    </div>
+  </section>
+  <section class="section page-body">
+    <div class="wrap">
+<div class="card rank-card" style="margin-bottom:16px">
   <div id="podium" class="podium" hidden></div>
 
-  <div class="card" style="margin-top:16px">
-    <div id="rank-state" class="muted">正在读取排行榜…</div>
+  <div id="rank-state">
+    <div class="empty-state">
+      <span class="empty-icon"><svg aria-hidden="true"><use href="#i-trophy"></use></svg></span>
+      <h2>排行榜尚未开放</h2>
+      <p>等级、大师、转生、战盟排行会直接读取服务端数据。当前数据接口还没有通过 HTTPS 对公网开放，所以这里先保持空状态，不展示测试角色。</p>
+      <p class="muted" style="margin-top:10px">开放后会按等级排序显示前 50 名，并在顶部展示前三名。</p>
+      <div class="actions">
+        <a class="btn btn-cyan" href="gameplay.html">先看玩法<svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-scroll">
     <table id="rank-table" hidden>
       <thead>
         <tr><th>#</th><th>角色</th><th>职业</th><th>等级</th><th>大师</th><th>转生</th><th>战盟</th></tr>
@@ -40,9 +106,37 @@
       <tbody></tbody>
     </table>
   </div>
-
-  <footer class="site" data-footer></footer>
 </div>
+
+<div class="card">
+  <h2>数据说明</h2>
+  <p>排行榜来自服务端账号库，按普通等级排序，同等级按大师等级与转生次数排列。本站不显示在线人数。</p>
+  <p class="muted">如果你在游戏内想快速查看，输入 <code>/rank</code> 即可打开游戏内排行榜。</p>
+</div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <span class="brand-mark sm" aria-hidden="true"><span>群</span></span>
+      <div>
+        <strong>群英会 MU ONLINE</strong>
+        <em>SEASON 6 · EPISODE 3 · LONG-TERM OVERSEAS SERVER</em>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="页脚导航">
+      <a href="gameplay.html">玩法</a>
+      <a href="ranking.html">排行榜</a>
+      <a href="schedule.html">活动日程</a>
+      <a href="notices.html">公告</a>
+      <a href="download.html">客户端下载</a>
+      <a href="register.html">注册账号</a>
+    </nav>
+    <p class="foot-note" data-footer>群英会 · 祝各位勇士游戏愉快</p>
+    <p class="foot-legal">本站为《群英会 MU ONLINE》玩家宣传站点，与 Webzen 及 MU Online 官方无关。游戏画面与名称版权归原权利人所有。</p>
+  </div>
+</footer>
 <script src="js/config.js"></script>
 <script src="js/site.js"></script>
 <script>
@@ -51,18 +145,14 @@
   const state = document.getElementById('rank-state');
   const table = document.getElementById('rank-table');
   const podium = document.getElementById('podium');
-
-  if (!cfg.apiBase) {
-    state.textContent = '排行榜暂未开放。';
-    return;
-  }
+  if (!cfg.apiBase) return; // 保留静态空状态，不展示测试数据
 
   try {
     const res = await fetch(cfg.apiBase.replace(/\/$/, '') + '/api/ranking?count=50', { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const rows = await res.json();
     if (!Array.isArray(rows) || !rows.length) {
-      state.textContent = '暂时还没有排行数据。';
+      state.innerHTML = '<div class="empty-state"><span class="empty-icon"><svg><use href="#i-trophy"></use></svg></span><h2>暂时还没有排行数据</h2><p>服务端还没有可展示的角色，开服后会自动出现。</p></div>';
       return;
     }
 
@@ -90,29 +180,22 @@
       tbody.appendChild(tr);
     });
 
-    // 前三名领奖台
     const top = rows.slice(0, 3);
     if (top.length) {
       podium.hidden = false;
       top.forEach(r => {
         const box = document.createElement('div');
         box.className = 'podium-card p' + (r.rank || 0);
-        const no = document.createElement('div');
-        no.className = 'podium-rank';
-        no.textContent = '#' + (r.rank ?? '');
-        const name = document.createElement('div');
-        name.className = 'podium-name';
-        name.textContent = r.name ?? '';
-        const meta = document.createElement('div');
-        meta.className = 'podium-meta';
-        meta.textContent = (r.className || '') + ' · Lv ' + (r.level ?? '') +
-          (r.resets ? ' · ' + r.resets + ' 转' : '');
+        const no = document.createElement('div'); no.className = 'podium-rank'; no.textContent = '#' + (r.rank ?? '');
+        const name = document.createElement('div'); name.className = 'podium-name'; name.textContent = r.name ?? '';
+        const meta = document.createElement('div'); meta.className = 'podium-meta';
+        meta.textContent = (r.className || '') + ' · Lv ' + (r.level ?? '') + (r.resets ? ' · ' + r.resets + ' 转' : '');
         box.append(no, name, meta);
         podium.appendChild(box);
       });
     }
   } catch (e) {
-    state.textContent = '排行榜读取失败，请稍后再试。';
+    state.innerHTML = '<div class="empty-state"><span class="empty-icon"><svg><use href="#i-trophy"></use></svg></span><h2>排行榜读取失败</h2><p>请稍后再试；如果持续失败，说明数据服务正在维护。</p></div>';
   }
 })();
 </script>

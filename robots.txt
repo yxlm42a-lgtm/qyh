@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yxlm42a-lgtm.github.io/qyh/sitemap.xml
