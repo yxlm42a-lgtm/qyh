@@ -54,29 +54,176 @@
     update();
   }
 
-  /* ---------------- 入场动画 ---------------- */
+  /* ---------------- 动效：入场 / 数字 / 视差 ---------------- */
 
-  const revealTargets = document.querySelectorAll('.sec-head, .feature, .step, .attr-panel, .split-col, .stat');
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('in');
-        observer.unobserve(entry.target);
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canObserve = 'IntersectionObserver' in window && !reduceMotion;
+
+  const revealGroups = [
+    ['.sec-head', 0],
+    ['.stat', 50],
+    ['.feature', 55],
+    ['.step', 90],
+    ['.start-cta', 0],
+    ['.faq details', 55],
+    ['.notice-list', 0],
+    ['.attr-panel', 0]
+  ];
+
+  let revealObserver = null;
+
+  const setupReveal = () => {
+    if (!canObserve) return;
+
+    if (!revealObserver) {
+      revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('in');
+          revealObserver.unobserve(entry.target);
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
+    }
+
+    revealGroups.forEach(([selector, step]) => {
+      document.querySelectorAll(selector).forEach((node, index) => {
+        if (node.dataset.revealReady) return;
+        node.dataset.revealReady = '1';
+        node.classList.add('reveal');
+        if (step) node.style.transitionDelay = Math.min(index * step, 420) + 'ms';
+        revealObserver.observe(node);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
-
-    revealTargets.forEach((node, index) => {
-      node.classList.add('reveal');
-      node.style.transitionDelay = Math.min(index % 6, 5) * 45 + 'ms';
-      observer.observe(node);
     });
 
-    // 兜底：观察器异常时也让内容出现，避免整段空白
+    document.querySelectorAll('.attr-panel').forEach(panel => {
+      if (panel.dataset.staggerReady) return;
+      panel.dataset.staggerReady = '1';
+      panel.classList.add('stagger-ready');
+      panel.querySelectorAll('.attr').forEach((row, index) => {
+        row.style.setProperty('--i', index);
+      });
+    });
+
+    // 兜底：4 秒后只显示当前视口内仍未触发的元素；视口外的继续等滚动
     window.setTimeout(() => {
-      document.querySelectorAll('.reveal:not(.in)').forEach(node => node.classList.add('in'));
+      document.querySelectorAll('.reveal:not(.in)').forEach(node => {
+        if (node.getBoundingClientRect().top < window.innerHeight) node.classList.add('in');
+      });
     }, 4000);
-  }
+  };
+
+  const countUp = element => {
+    const target = Number(element.dataset.count) || 0;
+    const duration = 900;
+    const delay = ((Number(element.dataset.countIndex) || 0) % 4) * 60;
+    const start = performance.now() + delay;
+    const ease = t => 1 - Math.pow(1 - t, 3);
+    let last = -1;
+    let lastPaint = 0;
+
+    const frame = now => {
+      const progress = Math.min(1, Math.max(0, (now - start) / duration));
+      if (now - lastPaint >= 32) {
+        const value = Math.round(target * ease(progress));
+        if (value !== last) {
+          element.textContent = String(value);
+          last = value;
+        }
+        lastPaint = now;
+      }
+      if (progress < 1) requestAnimationFrame(frame);
+      else element.textContent = String(target);
+    };
+    requestAnimationFrame(frame);
+  };
+
+  const setupCounters = () => {
+    const numbers = [...document.querySelectorAll('[data-count]')];
+    if (!numbers.length) return;
+
+    if (!canObserve) {
+      numbers.forEach(element => { element.textContent = element.dataset.count; });
+      return;
+    }
+
+    let counterObserver = null;
+
+    const startCount = element => {
+      if (element.dataset.counted) return;
+      element.dataset.counted = '1';
+      if (counterObserver) counterObserver.unobserve(element);
+      countUp(element);
+    };
+
+    counterObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) startCount(entry.target);
+      });
+    }, { rootMargin: '0px 0px 15% 0px', threshold: .2 });
+
+    numbers.forEach((element, index) => {
+      element.textContent = '0';
+      element.dataset.countIndex = index;
+      counterObserver.observe(element);
+    });
+
+    // 快速拖动滚动条/锚点跳转时，IntersectionObserver 可能整段跳过；
+    // 滚动时补一次邻近判断，避免数字停在 0。
+    let counterTick = false;
+    const checkCounters = () => {
+      counterTick = false;
+      numbers.forEach(element => {
+        if (element.dataset.counted) return;
+        const rect = element.getBoundingClientRect();
+        if (rect.top < window.innerHeight + 40 && rect.bottom > -240) startCount(element);
+      });
+    };
+    window.addEventListener('scroll', () => {
+      if (counterTick) return;
+      counterTick = true;
+      requestAnimationFrame(checkCounters);
+    }, { passive: true });
+    checkCounters();
+  };
+
+  const setupParallax = () => {
+    const hero = document.querySelector('.hero');
+    if (!hero || reduceMotion) return;
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+
+    let frame = 0;
+    let x = 0;
+    let y = 0;
+
+    const apply = () => {
+      hero.style.setProperty('--px', x.toFixed(3));
+      hero.style.setProperty('--py', y.toFixed(3));
+      frame = 0;
+    };
+
+    hero.addEventListener('pointermove', event => {
+      const rect = hero.getBoundingClientRect();
+      x = ((event.clientX - rect.left) / rect.width - .5) * 2;
+      y = ((event.clientY - rect.top) / rect.height - .5) * 2;
+      if (!frame) frame = requestAnimationFrame(apply);
+    }, { passive: true });
+
+    hero.addEventListener('pointerleave', () => {
+      x = 0;
+      y = 0;
+      if (!frame) frame = requestAnimationFrame(apply);
+    });
+  };
+
+  const syncAnimationState = () => {
+    document.documentElement.classList.toggle('is-paused', document.hidden);
+  };
+
+  setupReveal();
+  setupCounters();
+  setupParallax();
+  syncAnimationState();
+  document.addEventListener('visibilitychange', syncAnimationState);
 
   /* ---------------- 内容 ---------------- */
 
