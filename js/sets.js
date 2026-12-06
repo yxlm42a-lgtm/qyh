@@ -114,7 +114,7 @@
     `).join('');
 
     modal.querySelector('[data-piece-grid]').innerHTML = set.pieces.map(p => {
-      const fullName = p.name.startsWith(set.name) ? p.name : `${set.name} ${p.name}`;
+      const fullName = p.fullName || p.name;
       return `
       <div class="set-piece is-glowing">
         <span class="mini">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : slotIcon(p.slot)}</span>

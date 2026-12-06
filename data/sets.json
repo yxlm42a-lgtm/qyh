@@ -1,7 +1,7 @@
 [
  {
   "id": 1,
-  "name": "战神",
+  "name": "汉斯的皮套装",
   "nameEn": "Warrior",
   "classes": [
    "剑士",
@@ -13,7 +13,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "皮靴",
+    "name": "汉斯的皮靴",
     "group": 11,
     "number": 5,
     "requirements": {
@@ -36,11 +36,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/1-11-5.webp"
+    "image": "assets/sets/1-11-5.webp",
+    "baseName": "皮靴",
+    "fullName": "汉斯的皮靴"
    },
    {
     "slot": "护手",
-    "name": "皮护手",
+    "name": "汉斯的皮护手",
     "group": 10,
     "number": 5,
     "requirements": {
@@ -62,11 +64,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/1-10-5.webp"
+    "image": "assets/sets/1-10-5.webp",
+    "baseName": "皮护手",
+    "fullName": "汉斯的皮护手"
    },
    {
     "slot": "头盔",
-    "name": "皮盔",
+    "name": "汉斯的皮盔",
     "group": 7,
     "number": 5,
     "requirements": {
@@ -88,11 +92,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/1-7-5.webp"
+    "image": "assets/sets/1-7-5.webp",
+    "baseName": "皮盔",
+    "fullName": "汉斯的皮盔"
    },
    {
     "slot": "护腿",
-    "name": "皮护腿",
+    "name": "汉斯的皮护腿",
     "group": 9,
     "number": 5,
     "requirements": {
@@ -115,11 +121,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/1-9-5.webp"
+    "image": "assets/sets/1-9-5.webp",
+    "baseName": "皮护腿",
+    "fullName": "汉斯的皮护腿"
    },
    {
     "slot": "铠甲",
-    "name": "皮铠",
+    "name": "汉斯的皮铠",
     "group": 8,
     "number": 5,
     "requirements": {
@@ -142,11 +150,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/1-8-5.webp"
+    "image": "assets/sets/1-8-5.webp",
+    "baseName": "皮铠",
+    "fullName": "汉斯的皮铠"
    },
    {
     "slot": "权杖",
-    "name": "流星槌",
+    "name": "汉斯的流星槌",
     "group": 2,
     "number": 1,
     "requirements": {
@@ -171,11 +181,13 @@
      "魔剑士",
      "格斗家"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "流星槌",
+    "fullName": "汉斯的流星槌"
    },
    {
     "slot": "饰品",
-    "name": "冰之指环",
+    "name": "汉斯的冰之指环",
     "group": 13,
     "number": 8,
     "requirements": {
@@ -200,7 +212,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/1-13-8.webp"
+    "image": "assets/sets/1-13-8.webp",
+    "baseName": "冰之指环",
+    "fullName": "汉斯的冰之指环"
    }
   ],
   "thresholds": [
@@ -260,11 +274,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 2,
-  "name": "无名",
+  "name": "汉斯的强化皮套装",
   "nameEn": "Anonymous",
   "classes": [
    "剑士",
@@ -277,7 +292,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "皮靴",
+    "name": "汉斯的皮靴",
     "group": 11,
     "number": 5,
     "requirements": {
@@ -300,11 +315,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/2-11-5.webp"
+    "image": "assets/sets/2-11-5.webp",
+    "baseName": "皮靴",
+    "fullName": "汉斯的皮靴"
    },
    {
     "slot": "头盔",
-    "name": "皮盔",
+    "name": "汉斯的皮盔",
     "group": 7,
     "number": 5,
     "requirements": {
@@ -326,11 +343,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/2-7-5.webp"
+    "image": "assets/sets/2-7-5.webp",
+    "baseName": "皮盔",
+    "fullName": "汉斯的皮盔"
    },
    {
     "slot": "护腿",
-    "name": "皮护腿",
+    "name": "汉斯的皮护腿",
     "group": 9,
     "number": 5,
     "requirements": {
@@ -353,11 +372,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/2-9-5.webp"
+    "image": "assets/sets/2-9-5.webp",
+    "baseName": "皮护腿",
+    "fullName": "汉斯的皮护腿"
    },
    {
     "slot": "盾",
-    "name": "圆盾",
+    "name": "汉斯的圆盾",
     "group": 6,
     "number": 0,
     "requirements": {
@@ -380,7 +401,9 @@
      "弓箭手",
      "魔剑士"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "圆盾",
+    "fullName": "汉斯的圆盾"
    }
   ],
   "thresholds": [
@@ -420,11 +443,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 3,
-  "name": "海伯利安",
+  "name": "汉斯的青铜套装",
   "nameEn": "Hyperion",
   "classes": [
    "剑士",
@@ -437,7 +461,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "青铜靴",
+    "name": "汉斯的青铜靴",
     "group": 11,
     "number": 0,
     "requirements": {
@@ -460,11 +484,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/3-11-0.webp"
+    "image": "assets/sets/3-11-0.webp",
+    "baseName": "青铜靴",
+    "fullName": "汉斯的青铜靴"
    },
    {
     "slot": "护腿",
-    "name": "青铜护腿",
+    "name": "汉斯的青铜护腿",
     "group": 9,
     "number": 0,
     "requirements": {
@@ -487,11 +513,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/3-9-0.webp"
+    "image": "assets/sets/3-9-0.webp",
+    "baseName": "青铜护腿",
+    "fullName": "汉斯的青铜护腿"
    },
    {
     "slot": "铠甲",
-    "name": "青铜铠",
+    "name": "汉斯的青铜铠",
     "group": 8,
     "number": 0,
     "requirements": {
@@ -514,7 +542,9 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/3-8-0.webp"
+    "image": "assets/sets/3-8-0.webp",
+    "baseName": "青铜铠",
+    "fullName": "汉斯的青铜铠"
    }
   ],
   "thresholds": [
@@ -549,11 +579,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 4,
-  "name": "迷雾",
+  "name": "汉斯的强化青铜套装",
   "nameEn": "Mist",
   "classes": [
    "剑士",
@@ -565,7 +596,7 @@
   "pieces": [
    {
     "slot": "护手",
-    "name": "青铜护手",
+    "name": "汉斯的青铜护手",
     "group": 10,
     "number": 0,
     "requirements": {
@@ -588,11 +619,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/4-10-0.webp"
+    "image": "assets/sets/4-10-0.webp",
+    "baseName": "青铜护手",
+    "fullName": "汉斯的青铜护手"
    },
    {
     "slot": "护腿",
-    "name": "青铜护腿",
+    "name": "汉斯的青铜护腿",
     "group": 9,
     "number": 0,
     "requirements": {
@@ -615,11 +648,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/4-9-0.webp"
+    "image": "assets/sets/4-9-0.webp",
+    "baseName": "青铜护腿",
+    "fullName": "汉斯的青铜护腿"
    },
    {
     "slot": "头盔",
-    "name": "青铜盔",
+    "name": "汉斯的青铜盔",
     "group": 7,
     "number": 0,
     "requirements": {
@@ -641,7 +676,9 @@
      "圣导师"
     ],
     "ancient": 1,
-    "image": "assets/sets/4-7-0.webp"
+    "image": "assets/sets/4-7-0.webp",
+    "baseName": "青铜盔",
+    "fullName": "汉斯的青铜盔"
    }
   ],
   "thresholds": [
@@ -676,11 +713,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 5,
-  "name": "艾普莱特",
+  "name": "汉斯的翡翠套装",
   "nameEn": "Eplete",
   "classes": [
    "剑士",
@@ -693,7 +731,7 @@
   "pieces": [
    {
     "slot": "护腿",
-    "name": "翡翠护腿",
+    "name": "汉斯的翡翠护腿",
     "group": 9,
     "number": 6,
     "requirements": {
@@ -716,11 +754,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/5-9-6.webp"
+    "image": "assets/sets/5-9-6.webp",
+    "baseName": "翡翠护腿",
+    "fullName": "汉斯的翡翠护腿"
    },
    {
     "slot": "铠甲",
-    "name": "翡翠铠",
+    "name": "汉斯的翡翠铠",
     "group": 8,
     "number": 6,
     "requirements": {
@@ -742,11 +782,13 @@
      "魔剑士",
      "格斗家"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "翡翠铠",
+    "fullName": "汉斯的翡翠铠"
    },
    {
     "slot": "头盔",
-    "name": "翡翠盔",
+    "name": "汉斯的翡翠盔",
     "group": 7,
     "number": 6,
     "requirements": {
@@ -768,11 +810,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/5-7-6.webp"
+    "image": "assets/sets/5-7-6.webp",
+    "baseName": "翡翠盔",
+    "fullName": "汉斯的翡翠盔"
    },
    {
     "slot": "盾",
-    "name": "远古之盾",
+    "name": "汉斯的远古之盾",
     "group": 6,
     "number": 9,
     "requirements": {
@@ -793,11 +837,13 @@
      "圣导师",
      "魔剑士"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "远古之盾",
+    "fullName": "汉斯的远古之盾"
    },
    {
     "slot": "饰品",
-    "name": "雷之项链",
+    "name": "汉斯的雷之项链",
     "group": 13,
     "number": 12,
     "requirements": {
@@ -822,7 +868,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/5-13-12.webp"
+    "image": "assets/sets/5-13-12.webp",
+    "baseName": "雷之项链",
+    "fullName": "汉斯的雷之项链"
    }
   ],
   "thresholds": [
@@ -870,11 +918,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 6,
-  "name": "狂战士",
+  "name": "汉斯的强化翡翠套装",
   "nameEn": "Berserker",
   "classes": [
    "剑士",
@@ -886,7 +935,7 @@
   "pieces": [
    {
     "slot": "护腿",
-    "name": "翡翠护腿",
+    "name": "汉斯的翡翠护腿",
     "group": 9,
     "number": 6,
     "requirements": {
@@ -909,11 +958,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/6-9-6.webp"
+    "image": "assets/sets/6-9-6.webp",
+    "baseName": "翡翠护腿",
+    "fullName": "汉斯的翡翠护腿"
    },
    {
     "slot": "铠甲",
-    "name": "翡翠铠",
+    "name": "汉斯的翡翠铠",
     "group": 8,
     "number": 6,
     "requirements": {
@@ -935,11 +986,13 @@
      "魔剑士",
      "格斗家"
     ],
-    "ancient": 2
+    "ancient": 2,
+    "baseName": "翡翠铠",
+    "fullName": "汉斯的翡翠铠"
    },
    {
     "slot": "头盔",
-    "name": "翡翠盔",
+    "name": "汉斯的翡翠盔",
     "group": 7,
     "number": 6,
     "requirements": {
@@ -961,11 +1014,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/6-7-6.webp"
+    "image": "assets/sets/6-7-6.webp",
+    "baseName": "翡翠盔",
+    "fullName": "汉斯的翡翠盔"
    },
    {
     "slot": "护手",
-    "name": "翡翠护手",
+    "name": "汉斯的翡翠护手",
     "group": 10,
     "number": 6,
     "requirements": {
@@ -987,11 +1042,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/6-10-6.webp"
+    "image": "assets/sets/6-10-6.webp",
+    "baseName": "翡翠护手",
+    "fullName": "汉斯的翡翠护手"
    },
    {
     "slot": "靴子",
-    "name": "翡翠靴",
+    "name": "汉斯的翡翠靴",
     "group": 11,
     "number": 6,
     "requirements": {
@@ -1014,7 +1071,9 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/6-11-6.webp"
+    "image": "assets/sets/6-11-6.webp",
+    "baseName": "翡翠靴",
+    "fullName": "汉斯的翡翠靴"
    }
   ],
   "thresholds": [
@@ -1061,11 +1120,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 7,
-  "name": "迦楼罗",
+  "name": "汉斯的黄金套装",
   "nameEn": "Garuda",
   "classes": [
    "剑士",
@@ -1077,7 +1137,7 @@
   "pieces": [
    {
     "slot": "护腿",
-    "name": "黄金护腿",
+    "name": "汉斯的黄金护腿",
     "group": 9,
     "number": 8,
     "requirements": {
@@ -1100,11 +1160,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/7-9-8.webp"
+    "image": "assets/sets/7-9-8.webp",
+    "baseName": "黄金护腿",
+    "fullName": "汉斯的黄金护腿"
    },
    {
     "slot": "铠甲",
-    "name": "黄金铠",
+    "name": "汉斯的黄金铠",
     "group": 8,
     "number": 8,
     "requirements": {
@@ -1126,11 +1188,13 @@
      "魔剑士",
      "格斗家"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "黄金铠",
+    "fullName": "汉斯的黄金铠"
    },
    {
     "slot": "护手",
-    "name": "黄金护手",
+    "name": "汉斯的黄金护手",
     "group": 10,
     "number": 8,
     "requirements": {
@@ -1152,11 +1216,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/7-10-8.webp"
+    "image": "assets/sets/7-10-8.webp",
+    "baseName": "黄金护手",
+    "fullName": "汉斯的黄金护手"
    },
    {
     "slot": "靴子",
-    "name": "黄金靴",
+    "name": "汉斯的黄金靴",
     "group": 11,
     "number": 8,
     "requirements": {
@@ -1179,11 +1245,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/7-11-8.webp"
+    "image": "assets/sets/7-11-8.webp",
+    "baseName": "黄金靴",
+    "fullName": "汉斯的黄金靴"
    },
    {
     "slot": "饰品",
-    "name": "火之项链",
+    "name": "汉斯的火之项链",
     "group": 13,
     "number": 13,
     "requirements": {
@@ -1208,7 +1276,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/7-13-13.webp"
+    "image": "assets/sets/7-13-13.webp",
+    "baseName": "火之项链",
+    "fullName": "汉斯的火之项链"
    }
   ],
   "thresholds": [
@@ -1255,11 +1325,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 8,
-  "name": "云",
+  "name": "汉斯的强化黄金套装",
   "nameEn": "Cloud",
   "classes": [
    "剑士",
@@ -1271,7 +1342,7 @@
   "pieces": [
    {
     "slot": "护腿",
-    "name": "黄金护腿",
+    "name": "汉斯的黄金护腿",
     "group": 9,
     "number": 8,
     "requirements": {
@@ -1294,11 +1365,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/8-9-8.webp"
+    "image": "assets/sets/8-9-8.webp",
+    "baseName": "黄金护腿",
+    "fullName": "汉斯的黄金护腿"
    },
    {
     "slot": "头盔",
-    "name": "黄金盔",
+    "name": "汉斯的黄金盔",
     "group": 7,
     "number": 8,
     "requirements": {
@@ -1320,7 +1393,9 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/8-7-8.webp"
+    "image": "assets/sets/8-7-8.webp",
+    "baseName": "黄金盔",
+    "fullName": "汉斯的黄金盔"
    }
   ],
   "thresholds": [
@@ -1348,11 +1423,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 9,
-  "name": "坎塔塔",
+  "name": "汉斯的白金套装",
   "nameEn": "Kantata",
   "classes": [
    "剑士",
@@ -1364,7 +1440,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "白金靴",
+    "name": "汉斯的白金靴",
     "group": 11,
     "number": 9,
     "requirements": {
@@ -1386,11 +1462,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/9-11-9.webp"
+    "image": "assets/sets/9-11-9.webp",
+    "baseName": "白金靴",
+    "fullName": "汉斯的白金靴"
    },
    {
     "slot": "护手",
-    "name": "白金护手",
+    "name": "汉斯的白金护手",
     "group": 10,
     "number": 9,
     "requirements": {
@@ -1411,11 +1489,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/9-10-9.webp"
+    "image": "assets/sets/9-10-9.webp",
+    "baseName": "白金护手",
+    "fullName": "汉斯的白金护手"
    },
    {
     "slot": "铠甲",
-    "name": "白金铠",
+    "name": "汉斯的白金铠",
     "group": 8,
     "number": 9,
     "requirements": {
@@ -1437,11 +1517,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/9-8-9.webp"
+    "image": "assets/sets/9-8-9.webp",
+    "baseName": "白金铠",
+    "fullName": "汉斯的白金铠"
    },
    {
     "slot": "饰品",
-    "name": "风之指环",
+    "name": "汉斯的风之指环",
     "group": 13,
     "number": 23,
     "requirements": {
@@ -1466,11 +1548,13 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/9-13-23.webp"
+    "image": "assets/sets/9-13-23.webp",
+    "baseName": "风之指环",
+    "fullName": "汉斯的风之指环"
    },
    {
     "slot": "饰品",
-    "name": "毒之指环",
+    "name": "汉斯的毒之指环",
     "group": 13,
     "number": 9,
     "requirements": {
@@ -1495,7 +1579,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/9-13-9.webp"
+    "image": "assets/sets/9-13-9.webp",
+    "baseName": "毒之指环",
+    "fullName": "汉斯的毒之指环"
    }
   ],
   "thresholds": [
@@ -1543,11 +1629,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 10,
-  "name": "狂欢",
+  "name": "汉斯的强化白金套装",
   "nameEn": "Rave",
   "classes": [
    "剑士",
@@ -1559,7 +1646,7 @@
   "pieces": [
    {
     "slot": "头盔",
-    "name": "白金盔",
+    "name": "汉斯的白金盔",
     "group": 7,
     "number": 9,
     "requirements": {
@@ -1580,11 +1667,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/10-7-9.webp"
+    "image": "assets/sets/10-7-9.webp",
+    "baseName": "白金盔",
+    "fullName": "汉斯的白金盔"
    },
    {
     "slot": "护腿",
-    "name": "白金护腿",
+    "name": "汉斯的白金护腿",
     "group": 9,
     "number": 9,
     "requirements": {
@@ -1606,11 +1695,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/10-9-9.webp"
+    "image": "assets/sets/10-9-9.webp",
+    "baseName": "白金护腿",
+    "fullName": "汉斯的白金护腿"
    },
    {
     "slot": "铠甲",
-    "name": "白金铠",
+    "name": "汉斯的白金铠",
     "group": 8,
     "number": 9,
     "requirements": {
@@ -1632,7 +1723,9 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/10-8-9.webp"
+    "image": "assets/sets/10-8-9.webp",
+    "baseName": "白金铠",
+    "fullName": "汉斯的白金铠"
    }
   ],
   "thresholds": [
@@ -1667,11 +1760,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 11,
-  "name": "玄",
+  "name": "汉斯的龙王套装",
   "nameEn": "Hyon",
   "classes": [
    "剑士"
@@ -1682,7 +1776,7 @@
   "pieces": [
    {
     "slot": "剑",
-    "name": "雷神之剑",
+    "name": "汉斯的雷神之剑",
     "group": 0,
     "number": 14,
     "requirements": {
@@ -1707,11 +1801,13 @@
      "弓箭手",
      "魔剑士"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "雷神之剑",
+    "fullName": "汉斯的雷神之剑"
    },
    {
     "slot": "头盔",
-    "name": "龙王之盔",
+    "name": "汉斯的龙王之盔",
     "group": 7,
     "number": 1,
     "requirements": {
@@ -1732,11 +1828,13 @@
      "剑士"
     ],
     "image": "assets/sets/11-7-1.webp",
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "龙王之盔",
+    "fullName": "汉斯的龙王之盔"
    },
    {
     "slot": "靴子",
-    "name": "龙王之靴",
+    "name": "汉斯的龙王之靴",
     "group": 11,
     "number": 1,
     "requirements": {
@@ -1758,11 +1856,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/11-11-1.webp"
+    "image": "assets/sets/11-11-1.webp",
+    "baseName": "龙王之靴",
+    "fullName": "汉斯的龙王之靴"
    },
    {
     "slot": "护手",
-    "name": "龙王护手",
+    "name": "汉斯的龙王护手",
     "group": 10,
     "number": 1,
     "requirements": {
@@ -1784,7 +1884,9 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/11-10-1.webp"
+    "image": "assets/sets/11-10-1.webp",
+    "baseName": "龙王护手",
+    "fullName": "汉斯的龙王护手"
    }
   ],
   "thresholds": [
@@ -1827,11 +1929,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 12,
-  "name": "邪恶",
+  "name": "汉斯的强化龙王套装",
   "nameEn": "Vicious",
   "classes": [
    "剑士"
@@ -1842,7 +1945,7 @@
   "pieces": [
    {
     "slot": "饰品",
-    "name": "地之指环",
+    "name": "汉斯的地之指环",
     "group": 13,
     "number": 22,
     "requirements": {
@@ -1867,11 +1970,13 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/12-13-22.webp"
+    "image": "assets/sets/12-13-22.webp",
+    "baseName": "地之指环",
+    "fullName": "汉斯的地之指环"
    },
    {
     "slot": "头盔",
-    "name": "龙王之盔",
+    "name": "汉斯的龙王之盔",
     "group": 7,
     "number": 1,
     "requirements": {
@@ -1892,11 +1997,13 @@
      "剑士"
     ],
     "image": "assets/sets/12-7-1.webp",
-    "ancient": 2
+    "ancient": 2,
+    "baseName": "龙王之盔",
+    "fullName": "汉斯的龙王之盔"
    },
    {
     "slot": "护腿",
-    "name": "龙王护腿",
+    "name": "汉斯的龙王护腿",
     "group": 9,
     "number": 1,
     "requirements": {
@@ -1918,11 +2025,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/12-9-1.webp"
+    "image": "assets/sets/12-9-1.webp",
+    "baseName": "龙王护腿",
+    "fullName": "汉斯的龙王护腿"
    },
    {
     "slot": "铠甲",
-    "name": "龙王之铠",
+    "name": "汉斯的龙王之铠",
     "group": 8,
     "number": 1,
     "requirements": {
@@ -1944,7 +2053,9 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/12-8-1.webp"
+    "image": "assets/sets/12-8-1.webp",
+    "baseName": "龙王之铠",
+    "fullName": "汉斯的龙王之铠"
    }
   ],
   "thresholds": [
@@ -1986,11 +2097,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "汉斯的"
  },
  {
   "id": 13,
-  "name": "阿波罗",
+  "name": "帕希的革套装",
   "nameEn": "Apollo",
   "classes": [
    "魔法师"
@@ -2001,7 +2113,7 @@
   "pieces": [
    {
     "slot": "法杖",
-    "name": "骷髅杖",
+    "name": "帕希的骷髅杖",
     "group": 5,
     "number": 0,
     "requirements": {
@@ -2025,11 +2137,13 @@
      "魔剑士",
      "召唤"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "骷髅杖",
+    "fullName": "帕希的骷髅杖"
    },
    {
     "slot": "头盔",
-    "name": "革盔",
+    "name": "帕希的革盔",
     "group": 7,
     "number": 2,
     "requirements": {
@@ -2049,11 +2163,13 @@
      "魔法师"
     ],
     "ancient": 1,
-    "image": "assets/sets/13-7-2.webp"
+    "image": "assets/sets/13-7-2.webp",
+    "baseName": "革盔",
+    "fullName": "帕希的革盔"
    },
    {
     "slot": "铠甲",
-    "name": "革铠",
+    "name": "帕希的革铠",
     "group": 8,
     "number": 2,
     "requirements": {
@@ -2073,11 +2189,13 @@
      "魔法师",
      "魔剑士"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "革铠",
+    "fullName": "帕希的革铠"
    },
    {
     "slot": "护腿",
-    "name": "革护腿",
+    "name": "帕希的革护腿",
     "group": 9,
     "number": 2,
     "requirements": {
@@ -2098,11 +2216,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/13-9-2.webp"
+    "image": "assets/sets/13-9-2.webp",
+    "baseName": "革护腿",
+    "fullName": "帕希的革护腿"
    },
    {
     "slot": "护手",
-    "name": "革护手",
+    "name": "帕希的革护手",
     "group": 10,
     "number": 2,
     "requirements": {
@@ -2123,11 +2243,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/13-10-2.webp"
+    "image": "assets/sets/13-10-2.webp",
+    "baseName": "革护手",
+    "fullName": "帕希的革护手"
    },
    {
     "slot": "饰品",
-    "name": "冰之项链",
+    "name": "帕希的冰之项链",
     "group": 13,
     "number": 25,
     "requirements": {
@@ -2152,11 +2274,13 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/13-13-25.webp"
+    "image": "assets/sets/13-13-25.webp",
+    "baseName": "冰之项链",
+    "fullName": "帕希的冰之项链"
    },
    {
     "slot": "饰品",
-    "name": "魔法戒指",
+    "name": "帕希的魔法戒指",
     "group": 13,
     "number": 24,
     "requirements": {
@@ -2181,7 +2305,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/13-13-24.webp"
+    "image": "assets/sets/13-13-24.webp",
+    "baseName": "魔法戒指",
+    "fullName": "帕希的魔法戒指"
    }
   ],
   "thresholds": [
@@ -2241,11 +2367,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 14,
-  "name": "巴纳克",
+  "name": "帕希的强化革套装",
   "nameEn": "Barnake",
   "classes": [
    "魔法师"
@@ -2256,7 +2383,7 @@
   "pieces": [
    {
     "slot": "头盔",
-    "name": "革盔",
+    "name": "帕希的革盔",
     "group": 7,
     "number": 2,
     "requirements": {
@@ -2276,11 +2403,13 @@
      "魔法师"
     ],
     "ancient": 2,
-    "image": "assets/sets/14-7-2.webp"
+    "image": "assets/sets/14-7-2.webp",
+    "baseName": "革盔",
+    "fullName": "帕希的革盔"
    },
    {
     "slot": "护腿",
-    "name": "革护腿",
+    "name": "帕希的革护腿",
     "group": 9,
     "number": 2,
     "requirements": {
@@ -2301,11 +2430,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/14-9-2.webp"
+    "image": "assets/sets/14-9-2.webp",
+    "baseName": "革护腿",
+    "fullName": "帕希的革护腿"
    },
    {
     "slot": "靴子",
-    "name": "革靴",
+    "name": "帕希的革靴",
     "group": 11,
     "number": 2,
     "requirements": {
@@ -2326,7 +2457,9 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/14-11-2.webp"
+    "image": "assets/sets/14-11-2.webp",
+    "baseName": "革靴",
+    "fullName": "帕希的革靴"
    }
   ],
   "thresholds": [
@@ -2361,11 +2494,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 15,
-  "name": "伊维斯",
+  "name": "帕希的骷髅套装",
   "nameEn": "Evis",
   "classes": [
    "魔法师",
@@ -2377,7 +2511,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "骷髅铠",
+    "name": "帕希的骷髅铠",
     "group": 8,
     "number": 4,
     "requirements": {
@@ -2397,11 +2531,13 @@
      "魔法师",
      "魔剑士"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "骷髅铠",
+    "fullName": "帕希的骷髅铠"
    },
    {
     "slot": "护腿",
-    "name": "骷髅护腿",
+    "name": "帕希的骷髅护腿",
     "group": 9,
     "number": 4,
     "requirements": {
@@ -2422,11 +2558,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/15-9-4.webp"
+    "image": "assets/sets/15-9-4.webp",
+    "baseName": "骷髅护腿",
+    "fullName": "帕希的骷髅护腿"
    },
    {
     "slot": "靴子",
-    "name": "骷髅靴",
+    "name": "帕希的骷髅靴",
     "group": 11,
     "number": 4,
     "requirements": {
@@ -2447,11 +2585,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/15-11-4.webp"
+    "image": "assets/sets/15-11-4.webp",
+    "baseName": "骷髅靴",
+    "fullName": "帕希的骷髅靴"
    },
    {
     "slot": "饰品",
-    "name": "风之项链",
+    "name": "帕希的风之项链",
     "group": 13,
     "number": 26,
     "requirements": {
@@ -2476,7 +2616,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/15-13-26.webp"
+    "image": "assets/sets/15-13-26.webp",
+    "baseName": "风之项链",
+    "fullName": "帕希的风之项链"
    }
   ],
   "thresholds": [
@@ -2518,11 +2660,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 16,
-  "name": "希利安",
+  "name": "帕希的强化骷髅套装",
   "nameEn": "Sylion",
   "classes": [
    "魔法师"
@@ -2533,7 +2676,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "骷髅铠",
+    "name": "帕希的骷髅铠",
     "group": 8,
     "number": 4,
     "requirements": {
@@ -2553,11 +2696,13 @@
      "魔法师",
      "魔剑士"
     ],
-    "ancient": 2
+    "ancient": 2,
+    "baseName": "骷髅铠",
+    "fullName": "帕希的骷髅铠"
    },
    {
     "slot": "护手",
-    "name": "骷髅护手",
+    "name": "帕希的骷髅护手",
     "group": 10,
     "number": 4,
     "requirements": {
@@ -2578,11 +2723,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/16-10-4.webp"
+    "image": "assets/sets/16-10-4.webp",
+    "baseName": "骷髅护手",
+    "fullName": "帕希的骷髅护手"
    },
    {
     "slot": "靴子",
-    "name": "骷髅靴",
+    "name": "帕希的骷髅靴",
     "group": 11,
     "number": 4,
     "requirements": {
@@ -2603,11 +2750,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/16-11-4.webp"
+    "image": "assets/sets/16-11-4.webp",
+    "baseName": "骷髅靴",
+    "fullName": "帕希的骷髅靴"
    },
    {
     "slot": "头盔",
-    "name": "骷髅之盔",
+    "name": "帕希的骷髅之盔",
     "group": 7,
     "number": 4,
     "requirements": {
@@ -2627,7 +2776,9 @@
      "魔法师"
     ],
     "ancient": 1,
-    "image": "assets/sets/16-7-4.webp"
+    "image": "assets/sets/16-7-4.webp",
+    "baseName": "骷髅之盔",
+    "fullName": "帕希的骷髅之盔"
    }
   ],
   "thresholds": [
@@ -2670,11 +2821,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 17,
-  "name": "赫拉",
+  "name": "帕希的魔王套装",
   "nameEn": "Heras",
   "classes": [
    "魔法师"
@@ -2685,7 +2837,7 @@
   "pieces": [
    {
     "slot": "盾",
-    "name": "骷髅之盾",
+    "name": "帕希的骷髅之盾",
     "group": 6,
     "number": 6,
     "requirements": {
@@ -2708,11 +2860,13 @@
      "弓箭手",
      "魔剑士"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "骷髅之盾",
+    "fullName": "帕希的骷髅之盾"
    },
    {
     "slot": "护腿",
-    "name": "魔王护腿",
+    "name": "帕希的魔王护腿",
     "group": 9,
     "number": 7,
     "requirements": {
@@ -2733,11 +2887,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/17-9-7.webp"
+    "image": "assets/sets/17-9-7.webp",
+    "baseName": "魔王护腿",
+    "fullName": "帕希的魔王护腿"
    },
    {
     "slot": "铠甲",
-    "name": "魔王铠",
+    "name": "帕希的魔王铠",
     "group": 8,
     "number": 7,
     "requirements": {
@@ -2758,11 +2914,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/17-8-7.webp"
+    "image": "assets/sets/17-8-7.webp",
+    "baseName": "魔王铠",
+    "fullName": "帕希的魔王铠"
    },
    {
     "slot": "头盔",
-    "name": "魔王之盔",
+    "name": "帕希的魔王之盔",
     "group": 7,
     "number": 7,
     "requirements": {
@@ -2782,11 +2940,13 @@
      "魔法师"
     ],
     "ancient": 1,
-    "image": "assets/sets/17-7-7.webp"
+    "image": "assets/sets/17-7-7.webp",
+    "baseName": "魔王之盔",
+    "fullName": "帕希的魔王之盔"
    },
    {
     "slot": "护手",
-    "name": "魔王护手",
+    "name": "帕希的魔王护手",
     "group": 10,
     "number": 7,
     "requirements": {
@@ -2807,11 +2967,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/17-10-7.webp"
+    "image": "assets/sets/17-10-7.webp",
+    "baseName": "魔王护手",
+    "fullName": "帕希的魔王护手"
    },
    {
     "slot": "靴子",
-    "name": "魔王靴",
+    "name": "帕希的魔王靴",
     "group": 11,
     "number": 7,
     "requirements": {
@@ -2832,7 +2994,9 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/17-11-7.webp"
+    "image": "assets/sets/17-11-7.webp",
+    "baseName": "魔王靴",
+    "fullName": "帕希的魔王靴"
    }
   ],
   "thresholds": [
@@ -2887,11 +3051,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 18,
-  "name": "米内特",
+  "name": "帕希的强化魔王套装",
   "nameEn": "Minet",
   "classes": [
    "魔法师",
@@ -2903,7 +3068,7 @@
   "pieces": [
    {
     "slot": "护腿",
-    "name": "魔王护腿",
+    "name": "帕希的魔王护腿",
     "group": 9,
     "number": 7,
     "requirements": {
@@ -2924,11 +3089,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/18-9-7.webp"
+    "image": "assets/sets/18-9-7.webp",
+    "baseName": "魔王护腿",
+    "fullName": "帕希的魔王护腿"
    },
    {
     "slot": "铠甲",
-    "name": "魔王铠",
+    "name": "帕希的魔王铠",
     "group": 8,
     "number": 7,
     "requirements": {
@@ -2949,11 +3116,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/18-8-7.webp"
+    "image": "assets/sets/18-8-7.webp",
+    "baseName": "魔王铠",
+    "fullName": "帕希的魔王铠"
    },
    {
     "slot": "靴子",
-    "name": "魔王靴",
+    "name": "帕希的魔王靴",
     "group": 11,
     "number": 7,
     "requirements": {
@@ -2974,7 +3143,9 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/18-11-7.webp"
+    "image": "assets/sets/18-11-7.webp",
+    "baseName": "魔王靴",
+    "fullName": "帕希的魔王靴"
    }
   ],
   "thresholds": [
@@ -3009,11 +3180,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 19,
-  "name": "阿努比斯",
+  "name": "帕希的传说之套装",
   "nameEn": "Anubis",
   "classes": [
    "魔法师"
@@ -3024,7 +3196,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "传说之铠",
+    "name": "帕希的传说之铠",
     "group": 8,
     "number": 3,
     "requirements": {
@@ -3045,11 +3217,13 @@
      "魔剑士"
     ],
     "image": "assets/sets/19-8-3.webp",
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "传说之铠",
+    "fullName": "帕希的传说之铠"
    },
    {
     "slot": "头盔",
-    "name": "传说之盔",
+    "name": "帕希的传说之盔",
     "group": 7,
     "number": 3,
     "requirements": {
@@ -3069,11 +3243,13 @@
      "魔法师"
     ],
     "ancient": 1,
-    "image": "assets/sets/19-7-3.webp"
+    "image": "assets/sets/19-7-3.webp",
+    "baseName": "传说之盔",
+    "fullName": "帕希的传说之盔"
    },
    {
     "slot": "护手",
-    "name": "传说护手",
+    "name": "帕希的传说护手",
     "group": 10,
     "number": 3,
     "requirements": {
@@ -3094,11 +3270,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/19-10-3.webp"
+    "image": "assets/sets/19-10-3.webp",
+    "baseName": "传说护手",
+    "fullName": "帕希的传说护手"
    },
    {
     "slot": "饰品",
-    "name": "火之指环",
+    "name": "帕希的火之指环",
     "group": 13,
     "number": 21,
     "requirements": {
@@ -3123,7 +3301,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/19-13-21.webp"
+    "image": "assets/sets/19-13-21.webp",
+    "baseName": "火之指环",
+    "fullName": "帕希的火之指环"
    }
   ],
   "thresholds": [
@@ -3166,11 +3346,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 20,
-  "name": "艾尼斯",
+  "name": "帕希的强化传说套装",
   "nameEn": "Enis",
   "classes": [
    "魔法师"
@@ -3181,7 +3362,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "传说之铠",
+    "name": "帕希的传说之铠",
     "group": 8,
     "number": 3,
     "requirements": {
@@ -3202,11 +3383,13 @@
      "魔剑士"
     ],
     "image": "assets/sets/20-8-3.webp",
-    "ancient": 2
+    "ancient": 2,
+    "baseName": "传说之铠",
+    "fullName": "帕希的传说之铠"
    },
    {
     "slot": "头盔",
-    "name": "传说之盔",
+    "name": "帕希的传说之盔",
     "group": 7,
     "number": 3,
     "requirements": {
@@ -3226,11 +3409,13 @@
      "魔法师"
     ],
     "ancient": 2,
-    "image": "assets/sets/20-7-3.webp"
+    "image": "assets/sets/20-7-3.webp",
+    "baseName": "传说之盔",
+    "fullName": "帕希的传说之盔"
    },
    {
     "slot": "靴子",
-    "name": "传说之靴",
+    "name": "帕希的传说之靴",
     "group": 11,
     "number": 3,
     "requirements": {
@@ -3251,11 +3436,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/20-11-3.webp"
+    "image": "assets/sets/20-11-3.webp",
+    "baseName": "传说之靴",
+    "fullName": "帕希的传说之靴"
    },
    {
     "slot": "护腿",
-    "name": "传说护腿",
+    "name": "帕希的传说护腿",
     "group": 9,
     "number": 3,
     "requirements": {
@@ -3276,7 +3463,9 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/20-9-3.webp"
+    "image": "assets/sets/20-9-3.webp",
+    "baseName": "传说护腿",
+    "fullName": "帕希的传说护腿"
    }
   ],
   "thresholds": [
@@ -3317,11 +3506,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "帕希的"
  },
  {
   "id": 21,
-  "name": "刻托",
+  "name": "安吉拉的藤套装",
   "nameEn": "Ceto",
   "classes": [
    "弓箭手"
@@ -3332,7 +3522,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "藤靴",
+    "name": "安吉拉的藤靴",
     "group": 11,
     "number": 10,
     "requirements": {
@@ -3353,11 +3543,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/21-11-10.webp"
+    "image": "assets/sets/21-11-10.webp",
+    "baseName": "藤靴",
+    "fullName": "安吉拉的藤靴"
    },
    {
     "slot": "护手",
-    "name": "藤护手",
+    "name": "安吉拉的藤护手",
     "group": 10,
     "number": 10,
     "requirements": {
@@ -3378,11 +3570,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/21-10-10.webp"
+    "image": "assets/sets/21-10-10.webp",
+    "baseName": "藤护手",
+    "fullName": "安吉拉的藤护手"
    },
    {
     "slot": "头盔",
-    "name": "藤盔",
+    "name": "安吉拉的藤盔",
     "group": 7,
     "number": 10,
     "requirements": {
@@ -3403,11 +3597,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/21-7-10.webp"
+    "image": "assets/sets/21-7-10.webp",
+    "baseName": "藤盔",
+    "fullName": "安吉拉的藤盔"
    },
    {
     "slot": "护腿",
-    "name": "藤护腿",
+    "name": "安吉拉的藤护腿",
     "group": 9,
     "number": 10,
     "requirements": {
@@ -3428,11 +3624,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/21-9-10.webp"
+    "image": "assets/sets/21-9-10.webp",
+    "baseName": "藤护腿",
+    "fullName": "安吉拉的藤护腿"
    },
    {
     "slot": "剑",
-    "name": "西洋剑",
+    "name": "安吉拉的西洋剑",
     "group": 0,
     "number": 2,
     "requirements": {
@@ -3459,11 +3657,13 @@
      "魔剑士",
      "召唤"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "西洋剑",
+    "fullName": "安吉拉的西洋剑"
    },
    {
     "slot": "饰品",
-    "name": "地之指环",
+    "name": "安吉拉的地之指环",
     "group": 13,
     "number": 22,
     "requirements": {
@@ -3488,7 +3688,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/21-13-22.webp"
+    "image": "assets/sets/21-13-22.webp",
+    "baseName": "地之指环",
+    "fullName": "安吉拉的地之指环"
    }
   ],
   "thresholds": [
@@ -3541,11 +3743,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 22,
-  "name": "德雷克",
+  "name": "安吉拉的强化藤套装",
   "nameEn": "Drake",
   "classes": [
    "弓箭手"
@@ -3556,7 +3759,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "藤靴",
+    "name": "安吉拉的藤靴",
     "group": 11,
     "number": 10,
     "requirements": {
@@ -3577,11 +3780,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/22-11-10.webp"
+    "image": "assets/sets/22-11-10.webp",
+    "baseName": "藤靴",
+    "fullName": "安吉拉的藤靴"
    },
    {
     "slot": "铠甲",
-    "name": "藤铠",
+    "name": "安吉拉的藤铠",
     "group": 8,
     "number": 10,
     "requirements": {
@@ -3602,11 +3807,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/22-8-10.webp"
+    "image": "assets/sets/22-8-10.webp",
+    "baseName": "藤铠",
+    "fullName": "安吉拉的藤铠"
    },
    {
     "slot": "头盔",
-    "name": "藤盔",
+    "name": "安吉拉的藤盔",
     "group": 7,
     "number": 10,
     "requirements": {
@@ -3627,11 +3834,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/22-7-10.webp"
+    "image": "assets/sets/22-7-10.webp",
+    "baseName": "藤盔",
+    "fullName": "安吉拉的藤盔"
    },
    {
     "slot": "护腿",
-    "name": "藤护腿",
+    "name": "安吉拉的藤护腿",
     "group": 9,
     "number": 10,
     "requirements": {
@@ -3652,7 +3861,9 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/22-9-10.webp"
+    "image": "assets/sets/22-9-10.webp",
+    "baseName": "藤护腿",
+    "fullName": "安吉拉的藤护腿"
    }
   ],
   "thresholds": [
@@ -3693,11 +3904,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 23,
-  "name": "盖亚",
+  "name": "安吉拉的天蚕套装",
   "nameEn": "Gaia",
   "classes": [
    "弓箭手"
@@ -3708,7 +3920,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "天蚕铠",
+    "name": "安吉拉的天蚕铠",
     "group": 8,
     "number": 11,
     "requirements": {
@@ -3729,11 +3941,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/23-8-11.webp"
+    "image": "assets/sets/23-8-11.webp",
+    "baseName": "天蚕铠",
+    "fullName": "安吉拉的天蚕铠"
    },
    {
     "slot": "护手",
-    "name": "天蚕护手",
+    "name": "安吉拉的天蚕护手",
     "group": 10,
     "number": 11,
     "requirements": {
@@ -3754,11 +3968,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/23-10-11.webp"
+    "image": "assets/sets/23-10-11.webp",
+    "baseName": "天蚕护手",
+    "fullName": "安吉拉的天蚕护手"
    },
    {
     "slot": "头盔",
-    "name": "天蚕之盔",
+    "name": "安吉拉的天蚕之盔",
     "group": 7,
     "number": 11,
     "requirements": {
@@ -3779,11 +3995,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/23-7-11.webp"
+    "image": "assets/sets/23-7-11.webp",
+    "baseName": "天蚕之盔",
+    "fullName": "安吉拉的天蚕之盔"
    },
    {
     "slot": "护腿",
-    "name": "天蚕护腿",
+    "name": "安吉拉的天蚕护腿",
     "group": 9,
     "number": 11,
     "requirements": {
@@ -3804,11 +4022,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/23-9-11.webp"
+    "image": "assets/sets/23-9-11.webp",
+    "baseName": "天蚕护腿",
+    "fullName": "安吉拉的天蚕护腿"
    },
    {
     "slot": "弓",
-    "name": "黄金石弩",
+    "name": "安吉拉的黄金石弩",
     "group": 4,
     "number": 9,
     "requirements": {
@@ -3831,7 +4051,9 @@
     "classes": [
      "弓箭手"
     ],
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "黄金石弩",
+    "fullName": "安吉拉的黄金石弩"
    }
   ],
   "thresholds": [
@@ -3879,11 +4101,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 24,
-  "name": "法塞",
+  "name": "安吉拉的强化天蚕套装",
   "nameEn": "Fase",
   "classes": [
    "弓箭手"
@@ -3894,7 +4117,7 @@
   "pieces": [
    {
     "slot": "护手",
-    "name": "天蚕护手",
+    "name": "安吉拉的天蚕护手",
     "group": 10,
     "number": 11,
     "requirements": {
@@ -3915,11 +4138,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/24-10-11.webp"
+    "image": "assets/sets/24-10-11.webp",
+    "baseName": "天蚕护手",
+    "fullName": "安吉拉的天蚕护手"
    },
    {
     "slot": "护腿",
-    "name": "天蚕护腿",
+    "name": "安吉拉的天蚕护腿",
     "group": 9,
     "number": 11,
     "requirements": {
@@ -3940,11 +4165,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/24-9-11.webp"
+    "image": "assets/sets/24-9-11.webp",
+    "baseName": "天蚕护腿",
+    "fullName": "安吉拉的天蚕护腿"
    },
    {
     "slot": "靴子",
-    "name": "天蚕之靴",
+    "name": "安吉拉的天蚕之靴",
     "group": 11,
     "number": 11,
     "requirements": {
@@ -3965,7 +4192,9 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/24-11-11.webp"
+    "image": "assets/sets/24-11-11.webp",
+    "baseName": "天蚕之靴",
+    "fullName": "安吉拉的天蚕之靴"
    }
   ],
   "thresholds": [
@@ -3999,11 +4228,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 25,
-  "name": "奥丁",
+  "name": "安吉拉的风套装",
   "nameEn": "Odin",
   "classes": [
    "弓箭手"
@@ -4014,7 +4244,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "风之铠",
+    "name": "安吉拉的风之铠",
     "group": 8,
     "number": 12,
     "requirements": {
@@ -4035,11 +4265,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/25-8-12.webp"
+    "image": "assets/sets/25-8-12.webp",
+    "baseName": "风之铠",
+    "fullName": "安吉拉的风之铠"
    },
    {
     "slot": "护手",
-    "name": "风之护手",
+    "name": "安吉拉的风之护手",
     "group": 10,
     "number": 12,
     "requirements": {
@@ -4060,11 +4292,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/25-10-12.webp"
+    "image": "assets/sets/25-10-12.webp",
+    "baseName": "风之护手",
+    "fullName": "安吉拉的风之护手"
    },
    {
     "slot": "头盔",
-    "name": "风之盔",
+    "name": "安吉拉的风之盔",
     "group": 7,
     "number": 12,
     "requirements": {
@@ -4085,11 +4319,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/25-7-12.webp"
+    "image": "assets/sets/25-7-12.webp",
+    "baseName": "风之盔",
+    "fullName": "安吉拉的风之盔"
    },
    {
     "slot": "护腿",
-    "name": "风之护腿",
+    "name": "安吉拉的风之护腿",
     "group": 9,
     "number": 12,
     "requirements": {
@@ -4110,11 +4346,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/25-9-12.webp"
+    "image": "assets/sets/25-9-12.webp",
+    "baseName": "风之护腿",
+    "fullName": "安吉拉的风之护腿"
    },
    {
     "slot": "靴子",
-    "name": "风之靴",
+    "name": "安吉拉的风之靴",
     "group": 11,
     "number": 12,
     "requirements": {
@@ -4135,7 +4373,9 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/25-11-12.webp"
+    "image": "assets/sets/25-11-12.webp",
+    "baseName": "风之靴",
+    "fullName": "安吉拉的风之靴"
    }
   ],
   "thresholds": [
@@ -4183,11 +4423,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 26,
-  "name": "埃尔文",
+  "name": "安吉拉的强化风套装",
   "nameEn": "Elvian",
   "classes": [
    "弓箭手"
@@ -4198,7 +4439,7 @@
   "pieces": [
    {
     "slot": "护腿",
-    "name": "风之护腿",
+    "name": "安吉拉的风之护腿",
     "group": 9,
     "number": 12,
     "requirements": {
@@ -4219,11 +4460,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/26-9-12.webp"
+    "image": "assets/sets/26-9-12.webp",
+    "baseName": "风之护腿",
+    "fullName": "安吉拉的风之护腿"
    },
    {
     "slot": "靴子",
-    "name": "风之靴",
+    "name": "安吉拉的风之靴",
     "group": 11,
     "number": 12,
     "requirements": {
@@ -4244,7 +4487,9 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/26-11-12.webp"
+    "image": "assets/sets/26-11-12.webp",
+    "baseName": "风之靴",
+    "fullName": "安吉拉的风之靴"
    }
   ],
   "thresholds": [
@@ -4272,11 +4517,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 27,
-  "name": "阿尔戈",
+  "name": "安吉拉的精灵套装",
   "nameEn": "Argo",
   "classes": [
    "弓箭手"
@@ -4287,7 +4533,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "精灵之铠",
+    "name": "安吉拉的精灵之铠",
     "group": 8,
     "number": 13,
     "requirements": {
@@ -4308,11 +4554,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/27-8-13.webp"
+    "image": "assets/sets/27-8-13.webp",
+    "baseName": "精灵之铠",
+    "fullName": "安吉拉的精灵之铠"
    },
    {
     "slot": "护手",
-    "name": "精灵之护手",
+    "name": "安吉拉的精灵之护手",
     "group": 10,
     "number": 13,
     "requirements": {
@@ -4333,11 +4581,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/27-10-13.webp"
+    "image": "assets/sets/27-10-13.webp",
+    "baseName": "精灵之护手",
+    "fullName": "安吉拉的精灵之护手"
    },
    {
     "slot": "护腿",
-    "name": "精灵之护腿",
+    "name": "安吉拉的精灵之护腿",
     "group": 9,
     "number": 13,
     "requirements": {
@@ -4358,7 +4608,9 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/27-9-13.webp"
+    "image": "assets/sets/27-9-13.webp",
+    "baseName": "精灵之护腿",
+    "fullName": "安吉拉的精灵之护腿"
    }
   ],
   "thresholds": [
@@ -4393,11 +4645,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 28,
-  "name": "卡里斯",
+  "name": "安吉拉的强化精灵套装",
   "nameEn": "Karis",
   "classes": [
    "弓箭手"
@@ -4408,7 +4661,7 @@
   "pieces": [
    {
     "slot": "头盔",
-    "name": "精灵之盔",
+    "name": "安吉拉的精灵之盔",
     "group": 7,
     "number": 13,
     "requirements": {
@@ -4429,11 +4682,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/28-7-13.webp"
+    "image": "assets/sets/28-7-13.webp",
+    "baseName": "精灵之盔",
+    "fullName": "安吉拉的精灵之盔"
    },
    {
     "slot": "靴子",
-    "name": "精灵之靴",
+    "name": "安吉拉的精灵之靴",
     "group": 11,
     "number": 13,
     "requirements": {
@@ -4454,11 +4709,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/28-11-13.webp"
+    "image": "assets/sets/28-11-13.webp",
+    "baseName": "精灵之靴",
+    "fullName": "安吉拉的精灵之靴"
    },
    {
     "slot": "护腿",
-    "name": "精灵之护腿",
+    "name": "安吉拉的精灵之护腿",
     "group": 9,
     "number": 13,
     "requirements": {
@@ -4479,7 +4736,9 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/28-9-13.webp"
+    "image": "assets/sets/28-9-13.webp",
+    "baseName": "精灵之护腿",
+    "fullName": "安吉拉的精灵之护腿"
    }
   ],
   "thresholds": [
@@ -4514,11 +4773,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 29,
-  "name": "格温",
+  "name": "安吉拉的女神套装",
   "nameEn": "Gywen",
   "classes": [
    "弓箭手"
@@ -4529,7 +4789,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "女神之靴",
+    "name": "安吉拉的女神之靴",
     "group": 11,
     "number": 14,
     "requirements": {
@@ -4550,11 +4810,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/29-11-14.webp"
+    "image": "assets/sets/29-11-14.webp",
+    "baseName": "女神之靴",
+    "fullName": "安吉拉的女神之靴"
    },
    {
     "slot": "护手",
-    "name": "女神护手",
+    "name": "安吉拉的女神护手",
     "group": 10,
     "number": 14,
     "requirements": {
@@ -4575,11 +4837,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/29-10-14.webp"
+    "image": "assets/sets/29-10-14.webp",
+    "baseName": "女神护手",
+    "fullName": "安吉拉的女神护手"
    },
    {
     "slot": "铠甲",
-    "name": "女神之铠",
+    "name": "安吉拉的女神之铠",
     "group": 8,
     "number": 14,
     "requirements": {
@@ -4600,11 +4864,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/29-8-14.webp"
+    "image": "assets/sets/29-8-14.webp",
+    "baseName": "女神之铠",
+    "fullName": "安吉拉的女神之铠"
    },
    {
     "slot": "弓",
-    "name": "银翼之弓",
+    "name": "安吉拉的银翼之弓",
     "group": 4,
     "number": 5,
     "requirements": {
@@ -4628,11 +4894,13 @@
      "弓箭手"
     ],
     "ancient": 1,
-    "image": "assets/sets/29-4-5.webp"
+    "image": "assets/sets/29-4-5.webp",
+    "baseName": "银翼之弓",
+    "fullName": "安吉拉的银翼之弓"
    },
    {
     "slot": "饰品",
-    "name": "紫晶项链",
+    "name": "安吉拉的紫晶项链",
     "group": 13,
     "number": 28,
     "requirements": {
@@ -4657,7 +4925,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/29-13-28.webp"
+    "image": "assets/sets/29-13-28.webp",
+    "baseName": "紫晶项链",
+    "fullName": "安吉拉的紫晶项链"
    }
   ],
   "thresholds": [
@@ -4706,11 +4976,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 30,
-  "name": "阿鲁安",
+  "name": "安吉拉的强化女神套装",
   "nameEn": "Aruan",
   "classes": [
    "弓箭手"
@@ -4721,7 +4992,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "女神之靴",
+    "name": "安吉拉的女神之靴",
     "group": 11,
     "number": 14,
     "requirements": {
@@ -4742,11 +5013,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/30-11-14.webp"
+    "image": "assets/sets/30-11-14.webp",
+    "baseName": "女神之靴",
+    "fullName": "安吉拉的女神之靴"
    },
    {
     "slot": "护腿",
-    "name": "女神护腿",
+    "name": "安吉拉的女神护腿",
     "group": 9,
     "number": 14,
     "requirements": {
@@ -4767,11 +5040,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/30-9-14.webp"
+    "image": "assets/sets/30-9-14.webp",
+    "baseName": "女神护腿",
+    "fullName": "安吉拉的女神护腿"
    },
    {
     "slot": "铠甲",
-    "name": "女神之铠",
+    "name": "安吉拉的女神之铠",
     "group": 8,
     "number": 14,
     "requirements": {
@@ -4792,11 +5067,13 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/30-8-14.webp"
+    "image": "assets/sets/30-8-14.webp",
+    "baseName": "女神之铠",
+    "fullName": "安吉拉的女神之铠"
    },
    {
     "slot": "头盔",
-    "name": "女神之盔",
+    "name": "安吉拉的女神之盔",
     "group": 7,
     "number": 14,
     "requirements": {
@@ -4817,7 +5094,9 @@
      "弓箭手"
     ],
     "ancient": 2,
-    "image": "assets/sets/30-7-14.webp"
+    "image": "assets/sets/30-7-14.webp",
+    "baseName": "女神之盔",
+    "fullName": "安吉拉的女神之盔"
    }
   ],
   "thresholds": [
@@ -4859,11 +5138,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "安吉拉的"
  },
  {
   "id": 31,
-  "name": "盖恩",
+  "name": "凯文的亚特兰蒂斯套装",
   "nameEn": "Gaion",
   "classes": [
    "魔剑士"
@@ -4874,7 +5154,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "亚特兰蒂斯之靴",
+    "name": "凯文的亚特兰蒂斯之靴",
     "group": 11,
     "number": 15,
     "requirements": {
@@ -4895,11 +5175,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/31-11-15.webp"
+    "image": "assets/sets/31-11-15.webp",
+    "baseName": "亚特兰蒂斯之靴",
+    "fullName": "凯文的亚特兰蒂斯之靴"
    },
    {
     "slot": "护腿",
-    "name": "亚特兰蒂斯之护腿",
+    "name": "凯文的亚特兰蒂斯之护腿",
     "group": 9,
     "number": 15,
     "requirements": {
@@ -4920,11 +5202,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/31-9-15.webp"
+    "image": "assets/sets/31-9-15.webp",
+    "baseName": "亚特兰蒂斯之护腿",
+    "fullName": "凯文的亚特兰蒂斯之护腿"
    },
    {
     "slot": "铠甲",
-    "name": "亚特兰蒂斯之铠",
+    "name": "凯文的亚特兰蒂斯之铠",
     "group": 8,
     "number": 15,
     "requirements": {
@@ -4945,11 +5229,13 @@
      "魔剑士"
     ],
     "ancient": 1,
-    "image": "assets/sets/31-8-15.webp"
+    "image": "assets/sets/31-8-15.webp",
+    "baseName": "亚特兰蒂斯之铠",
+    "fullName": "凯文的亚特兰蒂斯之铠"
    },
    {
     "slot": "饰品",
-    "name": "水之项链",
+    "name": "凯文的水之项链",
     "group": 13,
     "number": 27,
     "requirements": {
@@ -4974,7 +5260,9 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/31-13-27.webp"
+    "image": "assets/sets/31-13-27.webp",
+    "baseName": "水之项链",
+    "fullName": "凯文的水之项链"
    }
   ],
   "thresholds": [
@@ -5017,11 +5305,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "凯文的"
  },
  {
   "id": 32,
-  "name": "穆林",
+  "name": "凯文的强化亚特兰蒂斯套装",
   "nameEn": "Muren",
   "classes": [
    "魔剑士"
@@ -5032,7 +5321,7 @@
   "pieces": [
    {
     "slot": "护手",
-    "name": "亚特兰蒂斯之护手",
+    "name": "凯文的亚特兰蒂斯之护手",
     "group": 10,
     "number": 15,
     "requirements": {
@@ -5053,11 +5342,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/32-10-15.webp"
+    "image": "assets/sets/32-10-15.webp",
+    "baseName": "亚特兰蒂斯之护手",
+    "fullName": "凯文的亚特兰蒂斯之护手"
    },
    {
     "slot": "护腿",
-    "name": "亚特兰蒂斯之护腿",
+    "name": "凯文的亚特兰蒂斯之护腿",
     "group": 9,
     "number": 15,
     "requirements": {
@@ -5078,11 +5369,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/32-9-15.webp"
+    "image": "assets/sets/32-9-15.webp",
+    "baseName": "亚特兰蒂斯之护腿",
+    "fullName": "凯文的亚特兰蒂斯之护腿"
    },
    {
     "slot": "铠甲",
-    "name": "亚特兰蒂斯之铠",
+    "name": "凯文的亚特兰蒂斯之铠",
     "group": 8,
     "number": 15,
     "requirements": {
@@ -5103,11 +5396,13 @@
      "魔剑士"
     ],
     "ancient": 2,
-    "image": "assets/sets/32-8-15.webp"
+    "image": "assets/sets/32-8-15.webp",
+    "baseName": "亚特兰蒂斯之铠",
+    "fullName": "凯文的亚特兰蒂斯之铠"
    },
    {
     "slot": "饰品",
-    "name": "火之指环",
+    "name": "凯文的火之指环",
     "group": 13,
     "number": 21,
     "requirements": {
@@ -5132,7 +5427,9 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/32-13-21.webp"
+    "image": "assets/sets/32-13-21.webp",
+    "baseName": "火之指环",
+    "fullName": "凯文的火之指环"
    }
   ],
   "thresholds": [
@@ -5175,11 +5472,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "凯文的"
  },
  {
   "id": 33,
-  "name": "阿格尼斯",
+  "name": "阿莱斯的圣魂套装",
   "nameEn": "Agnis",
   "classes": [
    "圣导师"
@@ -5190,7 +5488,7 @@
   "pieces": [
    {
     "slot": "铠甲",
-    "name": "圣魂之铠",
+    "name": "阿莱斯的圣魂之铠",
     "group": 8,
     "number": 26,
     "requirements": {
@@ -5211,11 +5509,13 @@
      "圣导师"
     ],
     "ancient": 1,
-    "image": "assets/sets/33-8-26.webp"
+    "image": "assets/sets/33-8-26.webp",
+    "baseName": "圣魂之铠",
+    "fullName": "阿莱斯的圣魂之铠"
    },
    {
     "slot": "护腿",
-    "name": "圣魂护腿",
+    "name": "阿莱斯的圣魂护腿",
     "group": 9,
     "number": 26,
     "requirements": {
@@ -5236,11 +5536,13 @@
      "圣导师"
     ],
     "ancient": 1,
-    "image": "assets/sets/33-9-26.webp"
+    "image": "assets/sets/33-9-26.webp",
+    "baseName": "圣魂护腿",
+    "fullName": "阿莱斯的圣魂护腿"
    },
    {
     "slot": "头盔",
-    "name": "圣魂之盔",
+    "name": "阿莱斯的圣魂之盔",
     "group": 7,
     "number": 26,
     "requirements": {
@@ -5261,11 +5563,13 @@
      "圣导师"
     ],
     "ancient": 1,
-    "image": "assets/sets/33-7-26.webp"
+    "image": "assets/sets/33-7-26.webp",
+    "baseName": "圣魂之盔",
+    "fullName": "阿莱斯的圣魂之盔"
    },
    {
     "slot": "饰品",
-    "name": "毒之指环",
+    "name": "阿莱斯的毒之指环",
     "group": 13,
     "number": 9,
     "requirements": {
@@ -5290,7 +5594,9 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/33-13-9.webp"
+    "image": "assets/sets/33-13-9.webp",
+    "baseName": "毒之指环",
+    "fullName": "阿莱斯的毒之指环"
    }
   ],
   "thresholds": [
@@ -5333,11 +5639,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "阿莱斯的"
  },
  {
   "id": 34,
-  "name": "布洛伊",
+  "name": "阿莱斯的强化圣魂套装",
   "nameEn": "Broy",
   "classes": [
    "圣导师"
@@ -5348,7 +5655,7 @@
   "pieces": [
    {
     "slot": "护腿",
-    "name": "圣魂护腿",
+    "name": "阿莱斯的圣魂护腿",
     "group": 9,
     "number": 26,
     "requirements": {
@@ -5369,11 +5676,13 @@
      "圣导师"
     ],
     "ancient": 2,
-    "image": "assets/sets/34-9-26.webp"
+    "image": "assets/sets/34-9-26.webp",
+    "baseName": "圣魂护腿",
+    "fullName": "阿莱斯的圣魂护腿"
    },
    {
     "slot": "护手",
-    "name": "圣魂护手",
+    "name": "阿莱斯的圣魂护手",
     "group": 10,
     "number": 26,
     "requirements": {
@@ -5394,11 +5703,13 @@
      "圣导师"
     ],
     "ancient": 2,
-    "image": "assets/sets/34-10-26.webp"
+    "image": "assets/sets/34-10-26.webp",
+    "baseName": "圣魂护手",
+    "fullName": "阿莱斯的圣魂护手"
    },
    {
     "slot": "靴子",
-    "name": "圣魂之靴",
+    "name": "阿莱斯的圣魂之靴",
     "group": 11,
     "number": 26,
     "requirements": {
@@ -5419,11 +5730,13 @@
      "圣导师"
     ],
     "ancient": 2,
-    "image": "assets/sets/34-11-26.webp"
+    "image": "assets/sets/34-11-26.webp",
+    "baseName": "圣魂之靴",
+    "fullName": "阿莱斯的圣魂之靴"
    },
    {
     "slot": "饰品",
-    "name": "冰之项链",
+    "name": "阿莱斯的冰之项链",
     "group": 13,
     "number": 25,
     "requirements": {
@@ -5448,7 +5761,9 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/34-13-25.webp"
+    "image": "assets/sets/34-13-25.webp",
+    "baseName": "冰之项链",
+    "fullName": "阿莱斯的冰之项链"
    }
   ],
   "thresholds": [
@@ -5491,11 +5806,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "阿莱斯的"
  },
  {
   "id": 35,
-  "name": "克罗诺",
+  "name": "露茜的红翼套装",
   "nameEn": "Chrono",
   "classes": [
    "召唤"
@@ -5506,7 +5822,7 @@
   "pieces": [
    {
     "slot": "头盔",
-    "name": "红翼之盔",
+    "name": "露茜的红翼之盔",
     "group": 7,
     "number": 40,
     "requirements": {
@@ -5527,11 +5843,13 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/35-7-40.webp"
+    "image": "assets/sets/35-7-40.webp",
+    "baseName": "红翼之盔",
+    "fullName": "露茜的红翼之盔"
    },
    {
     "slot": "护腿",
-    "name": "红翼之护腿",
+    "name": "露茜的红翼之护腿",
     "group": 9,
     "number": 40,
     "requirements": {
@@ -5552,11 +5870,13 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/35-9-40.webp"
+    "image": "assets/sets/35-9-40.webp",
+    "baseName": "红翼之护腿",
+    "fullName": "露茜的红翼之护腿"
    },
    {
     "slot": "护手",
-    "name": "红翼之护手",
+    "name": "露茜的红翼之护手",
     "group": 10,
     "number": 40,
     "requirements": {
@@ -5577,11 +5897,13 @@
      "召唤"
     ],
     "ancient": 1,
-    "image": "assets/sets/35-10-40.webp"
+    "image": "assets/sets/35-10-40.webp",
+    "baseName": "红翼之护手",
+    "fullName": "露茜的红翼之护手"
    },
    {
     "slot": "饰品",
-    "name": "魔法戒指",
+    "name": "露茜的魔法戒指",
     "group": 13,
     "number": 24,
     "requirements": {
@@ -5606,7 +5928,9 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/35-13-24.webp"
+    "image": "assets/sets/35-13-24.webp",
+    "baseName": "魔法戒指",
+    "fullName": "露茜的魔法戒指"
    }
   ],
   "thresholds": [
@@ -5649,11 +5973,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "露茜的"
  },
  {
   "id": 36,
-  "name": "塞梅登",
+  "name": "露茜的强化红翼套装",
   "nameEn": "Semeden",
   "classes": [
    "召唤"
@@ -5664,7 +5989,7 @@
   "pieces": [
    {
     "slot": "靴子",
-    "name": "红翼之靴",
+    "name": "露茜的红翼之靴",
     "group": 11,
     "number": 40,
     "requirements": {
@@ -5685,11 +6010,13 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/36-11-40.webp"
+    "image": "assets/sets/36-11-40.webp",
+    "baseName": "红翼之靴",
+    "fullName": "露茜的红翼之靴"
    },
    {
     "slot": "护手",
-    "name": "红翼之护手",
+    "name": "露茜的红翼之护手",
     "group": 10,
     "number": 40,
     "requirements": {
@@ -5710,11 +6037,13 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/36-10-40.webp"
+    "image": "assets/sets/36-10-40.webp",
+    "baseName": "红翼之护手",
+    "fullName": "露茜的红翼之护手"
    },
    {
     "slot": "铠甲",
-    "name": "红翼之铠",
+    "name": "露茜的红翼之铠",
     "group": 8,
     "number": 40,
     "requirements": {
@@ -5735,11 +6064,13 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/36-8-40.webp"
+    "image": "assets/sets/36-8-40.webp",
+    "baseName": "红翼之铠",
+    "fullName": "露茜的红翼之铠"
    },
    {
     "slot": "头盔",
-    "name": "红翼之盔",
+    "name": "露茜的红翼之盔",
     "group": 7,
     "number": 40,
     "requirements": {
@@ -5760,7 +6091,9 @@
      "召唤"
     ],
     "ancient": 2,
-    "image": "assets/sets/36-7-40.webp"
+    "image": "assets/sets/36-7-40.webp",
+    "baseName": "红翼之盔",
+    "fullName": "露茜的红翼之盔"
    }
   ],
   "thresholds": [
@@ -5802,11 +6135,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "露茜的"
  },
  {
   "id": 37,
-  "name": "织女",
+  "name": "维加套装",
   "nameEn": "Vega",
   "classes": [
    "格斗家"
@@ -5817,7 +6151,7 @@
   "pieces": [
    {
     "slot": "剑",
-    "name": "神圣火焰拳刃",
+    "name": "维加的神圣火焰拳刃",
     "group": 0,
     "number": 32,
     "requirements": {
@@ -5841,11 +6175,13 @@
      "格斗家"
     ],
     "image": "assets/sets/37-0-32.webp",
-    "ancient": 1
+    "ancient": 1,
+    "baseName": "神圣火焰拳刃",
+    "fullName": "维加的神圣火焰拳刃"
    },
    {
     "slot": "头盔",
-    "name": "神圣火焰之盔",
+    "name": "维加的神圣火焰之盔",
     "group": 7,
     "number": 59,
     "requirements": {
@@ -5866,11 +6202,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/37-7-59.webp"
+    "image": "assets/sets/37-7-59.webp",
+    "baseName": "神圣火焰之盔",
+    "fullName": "维加的神圣火焰之盔"
    },
    {
     "slot": "铠甲",
-    "name": "神圣火焰之铠",
+    "name": "维加的神圣火焰之铠",
     "group": 8,
     "number": 59,
     "requirements": {
@@ -5891,11 +6229,13 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/37-8-59.webp"
+    "image": "assets/sets/37-8-59.webp",
+    "baseName": "神圣火焰之铠",
+    "fullName": "维加的神圣火焰之铠"
    },
    {
     "slot": "护腿",
-    "name": "神圣火焰护腿",
+    "name": "维加的神圣火焰护腿",
     "group": 9,
     "number": 59,
     "requirements": {
@@ -5916,7 +6256,9 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/37-9-59.webp"
+    "image": "assets/sets/37-9-59.webp",
+    "baseName": "神圣火焰护腿",
+    "fullName": "维加的神圣火焰护腿"
    }
   ],
   "thresholds": [
@@ -5958,11 +6300,12 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "维加的"
  },
  {
   "id": 38,
-  "name": "查默",
+  "name": "卡默套装",
   "nameEn": "Chamer",
   "classes": [
    "格斗家"
@@ -5973,7 +6316,7 @@
   "pieces": [
    {
     "slot": "剑",
-    "name": "神圣火焰拳刃",
+    "name": "卡默的神圣火焰拳刃",
     "group": 0,
     "number": 32,
     "requirements": {
@@ -5997,11 +6340,13 @@
      "格斗家"
     ],
     "image": "assets/sets/38-0-32.webp",
-    "ancient": 2
+    "ancient": 2,
+    "baseName": "神圣火焰拳刃",
+    "fullName": "卡默的神圣火焰拳刃"
    },
    {
     "slot": "铠甲",
-    "name": "神圣火焰之铠",
+    "name": "卡默的神圣火焰之铠",
     "group": 8,
     "number": 59,
     "requirements": {
@@ -6022,11 +6367,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/38-8-59.webp"
+    "image": "assets/sets/38-8-59.webp",
+    "baseName": "神圣火焰之铠",
+    "fullName": "卡默的神圣火焰之铠"
    },
    {
     "slot": "护腿",
-    "name": "神圣火焰护腿",
+    "name": "卡默的神圣火焰护腿",
     "group": 9,
     "number": 59,
     "requirements": {
@@ -6047,11 +6394,13 @@
      "格斗家"
     ],
     "ancient": 2,
-    "image": "assets/sets/38-9-59.webp"
+    "image": "assets/sets/38-9-59.webp",
+    "baseName": "神圣火焰护腿",
+    "fullName": "卡默的神圣火焰护腿"
    },
    {
     "slot": "靴子",
-    "name": "神圣火焰之靴",
+    "name": "卡默的神圣火焰之靴",
     "group": 11,
     "number": 59,
     "requirements": {
@@ -6072,7 +6421,9 @@
      "格斗家"
     ],
     "ancient": 1,
-    "image": "assets/sets/38-11-59.webp"
+    "image": "assets/sets/38-11-59.webp",
+    "baseName": "神圣火焰之靴",
+    "fullName": "卡默的神圣火焰之靴"
    }
   ],
   "thresholds": [
@@ -6115,6 +6466,7 @@
    ],
    "note": "混沌城堡与宝箱掉落暂未列入",
    "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
-  }
+  },
+  "prefix": "卡默的"
  }
 ]
