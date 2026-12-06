@@ -1,0 +1,6120 @@
+[
+ {
+  "id": 1,
+  "name": "战神",
+  "nameEn": "Warrior",
+  "classes": [
+   "剑士",
+   "圣导师"
+  ],
+  "pieceCount": 7,
+  "minPieces": 2,
+  "maxPieces": 7,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "皮靴",
+    "group": 11,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 2,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 5,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/1-11-5.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "皮护手",
+    "group": 10,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 2,
+    "damage": null,
+    "attackSpeed": 8,
+    "durability": 30,
+    "itemLevel": 4,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/1-10-5.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "皮盔",
+    "group": 7,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 5,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 6,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/1-7-5.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "皮护腿",
+    "group": 9,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 7,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 8,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/1-9-5.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "皮铠",
+    "group": 8,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 10,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/1-8-5.webp"
+   },
+   {
+    "slot": "权杖",
+    "name": "流星槌",
+    "group": 2,
+    "number": 1,
+    "requirements": {
+     "strength": 100
+    },
+    "defense": null,
+    "damage": [
+     13,
+     22
+    ],
+    "attackSpeed": 15,
+    "durability": 25,
+    "itemLevel": 13,
+    "options": [
+     "luck",
+     "physicalDamageOption",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "饰品",
+    "name": "冰之指环",
+    "group": 13,
+    "number": 8,
+    "requirements": {
+     "level": 20
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 20,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/1-13-8.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "力量增加+10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "技能攻击力增加 +10"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "增加最大AG +20"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "AG获取率增加+5"
+    ]
+   },
+   {
+    "pieces": 6,
+    "options": [
+     "防御力增加 +20"
+    ]
+   },
+   {
+    "pieces": 7,
+    "options": [
+     "敏捷增加+10",
+     "增加暴击伤害率 5%",
+     "卓越伤害率增加5%",
+     "力量增加+25"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 2,
+  "name": "无名",
+  "nameEn": "Anonymous",
+  "classes": [
+   "剑士",
+   "圣导师",
+   "格斗家"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "皮靴",
+    "group": 11,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 2,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 5,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/2-11-5.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "皮盔",
+    "group": 7,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 5,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 6,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/2-7-5.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "皮护腿",
+    "group": 9,
+    "number": 5,
+    "requirements": {
+     "strength": 80
+    },
+    "defense": 7,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 8,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/2-9-5.webp"
+   },
+   {
+    "slot": "盾",
+    "name": "圆盾",
+    "group": 6,
+    "number": 0,
+    "requirements": {
+     "strength": 70
+    },
+    "defense": 1,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 3,
+    "options": [
+     "luck",
+     "defenseRateOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士"
+    ],
+    "ancient": 1
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加最大生命+50"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "敏捷增加+50"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "盾牌防御力增加 +25%",
+     "增加伤害+30"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 3,
+  "name": "海伯利安",
+  "nameEn": "Hyperion",
+  "classes": [
+   "剑士",
+   "圣导师",
+   "魔剑士"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "青铜靴",
+    "group": 11,
+    "number": 0,
+    "requirements": {
+     "strength": 80,
+     "dexterity": 20
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 34,
+    "itemLevel": 12,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/3-11-0.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "青铜护腿",
+    "group": 9,
+    "number": 0,
+    "requirements": {
+     "strength": 80,
+     "dexterity": 20
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 34,
+    "itemLevel": 15,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/3-9-0.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "青铜铠",
+    "group": 8,
+    "number": 0,
+    "requirements": {
+     "strength": 80,
+     "dexterity": 20
+    },
+    "defense": 14,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 34,
+    "itemLevel": 18,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/3-8-0.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "精力增加+15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "敏捷增加+15",
+     "技能攻击力增加 +20",
+     "最大魔法值 +30"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 4,
+  "name": "迷雾",
+  "nameEn": "Mist",
+  "classes": [
+   "剑士",
+   "圣导师"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "护手",
+    "name": "青铜护手",
+    "group": 10,
+    "number": 0,
+    "requirements": {
+     "strength": 80,
+     "dexterity": 20
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": 4,
+    "durability": 34,
+    "itemLevel": 13,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/4-10-0.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "青铜护腿",
+    "group": 9,
+    "number": 0,
+    "requirements": {
+     "strength": 80,
+     "dexterity": 20
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 34,
+    "itemLevel": 15,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/4-9-0.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "青铜盔",
+    "group": 7,
+    "number": 0,
+    "requirements": {
+     "strength": 80,
+     "dexterity": 20
+    },
+    "defense": 9,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 34,
+    "itemLevel": 16,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/4-7-0.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加体力+20"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "技能攻击力增加 +30",
+     "双倍伤害率 10%",
+     "敏捷增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 5,
+  "name": "艾普莱特",
+  "nameEn": "Eplete",
+  "classes": [
+   "剑士",
+   "圣导师",
+   "格斗家"
+  ],
+  "pieceCount": 5,
+  "minPieces": 2,
+  "maxPieces": 5,
+  "pieces": [
+   {
+    "slot": "护腿",
+    "name": "翡翠护腿",
+    "group": 9,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 14,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 40,
+    "itemLevel": 25,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/5-9-6.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "翡翠铠",
+    "group": 8,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 40,
+    "itemLevel": 28,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "头盔",
+    "name": "翡翠盔",
+    "group": 7,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 12,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 40,
+    "itemLevel": 26,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/5-7-6.webp"
+   },
+   {
+    "slot": "盾",
+    "name": "远古之盾",
+    "group": 6,
+    "number": 9,
+    "requirements": {
+     "strength": 120
+    },
+    "defense": 8,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 38,
+    "itemLevel": 25,
+    "options": [
+     "luck",
+     "defenseRateOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "饰品",
+    "name": "雷之项链",
+    "group": 13,
+    "number": 12,
+    "requirements": {
+     "level": 21
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 21,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentWizardryAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/5-13-12.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加伤害成功率+50"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "增加魔法伤害+5%"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "增加最大生命+50",
+     "增加最大AG +30",
+     "增加暴击伤害率 10%",
+     "卓越伤害率增加10%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 6,
+  "name": "狂战士",
+  "nameEn": "Berserker",
+  "classes": [
+   "剑士",
+   "圣导师"
+  ],
+  "pieceCount": 5,
+  "minPieces": 2,
+  "maxPieces": 5,
+  "pieces": [
+   {
+    "slot": "护腿",
+    "name": "翡翠护腿",
+    "group": 9,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 14,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 40,
+    "itemLevel": 25,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/6-9-6.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "翡翠铠",
+    "group": 8,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 40,
+    "itemLevel": 28,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 2
+   },
+   {
+    "slot": "头盔",
+    "name": "翡翠盔",
+    "group": 7,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 12,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 40,
+    "itemLevel": 26,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/6-7-6.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "翡翠护手",
+    "group": 10,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 7,
+    "damage": null,
+    "attackSpeed": 10,
+    "durability": 40,
+    "itemLevel": 22,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/6-10-6.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "翡翠靴",
+    "group": 11,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 8,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 40,
+    "itemLevel": 22,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/6-11-6.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "最大伤害增加+10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "最大伤害增加+20"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "最大伤害增加+30"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "最大伤害增加+40",
+     "技能攻击力增加 +40",
+     "力量增加+40"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 7,
+  "name": "迦楼罗",
+  "nameEn": "Garuda",
+  "classes": [
+   "剑士",
+   "魔剑士"
+  ],
+  "pieceCount": 5,
+  "minPieces": 2,
+  "maxPieces": 5,
+  "pieces": [
+   {
+    "slot": "护腿",
+    "name": "黄金护腿",
+    "group": 9,
+    "number": 8,
+    "requirements": {
+     "strength": 100,
+     "dexterity": 30
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 44,
+    "itemLevel": 35,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/7-9-8.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "黄金铠",
+    "group": 8,
+    "number": 8,
+    "requirements": {
+     "strength": 100,
+     "dexterity": 30
+    },
+    "defense": 22,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 44,
+    "itemLevel": 38,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "护手",
+    "name": "黄金护手",
+    "group": 10,
+    "number": 8,
+    "requirements": {
+     "strength": 100,
+     "dexterity": 30
+    },
+    "defense": 9,
+    "damage": null,
+    "attackSpeed": 8,
+    "durability": 44,
+    "itemLevel": 32,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/7-10-8.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "黄金靴",
+    "group": 11,
+    "number": 8,
+    "requirements": {
+     "strength": 100,
+     "dexterity": 30
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 44,
+    "itemLevel": 32,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/7-11-8.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "火之项链",
+    "group": 13,
+    "number": 13,
+    "requirements": {
+     "level": 13
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 13,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/7-13-13.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加最大AG +30"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 5%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "精力增加+15"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "增加最大生命+50",
+     "技能攻击力增加 +25",
+     "增加魔法伤害+15%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 8,
+  "name": "云",
+  "nameEn": "Cloud",
+  "classes": [
+   "剑士",
+   "格斗家"
+  ],
+  "pieceCount": 2,
+  "minPieces": 2,
+  "maxPieces": 2,
+  "pieces": [
+   {
+    "slot": "护腿",
+    "name": "黄金护腿",
+    "group": 9,
+    "number": 8,
+    "requirements": {
+     "strength": 100,
+     "dexterity": 30
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 44,
+    "itemLevel": 35,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/8-9-8.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "黄金盔",
+    "group": 7,
+    "number": 8,
+    "requirements": {
+     "strength": 100,
+     "dexterity": 30
+    },
+    "defense": 17,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 44,
+    "itemLevel": 36,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/8-7-8.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加暴击伤害率 20%",
+     "增加暴击伤害+50"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 9,
+  "name": "坎塔塔",
+  "nameEn": "Kantata",
+  "classes": [
+   "剑士",
+   "魔剑士"
+  ],
+  "pieceCount": 5,
+  "minPieces": 2,
+  "maxPieces": 5,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "白金靴",
+    "group": 11,
+    "number": 9,
+    "requirements": {
+     "strength": 130
+    },
+    "defense": 12,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 42,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/9-11-9.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "白金护手",
+    "group": 10,
+    "number": 9,
+    "requirements": {
+     "strength": 130
+    },
+    "defense": 12,
+    "damage": null,
+    "attackSpeed": 4,
+    "durability": 50,
+    "itemLevel": 42,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/9-10-9.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "白金铠",
+    "group": 8,
+    "number": 9,
+    "requirements": {
+     "strength": 130
+    },
+    "defense": 30,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 48,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/9-8-9.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "风之指环",
+    "group": 13,
+    "number": 23,
+    "requirements": {
+     "level": 44
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 44,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/9-13-23.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "毒之指环",
+    "group": 13,
+    "number": 9,
+    "requirements": {
+     "level": 17
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 17,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/9-13-9.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "精力增加+15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加体力+30"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "增加魔法伤害+10%"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "力量增加+15",
+     "技能攻击力增加 +25",
+     "卓越伤害率增加10%",
+     "卓越伤害增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 10,
+  "name": "狂欢",
+  "nameEn": "Rave",
+  "classes": [
+   "剑士",
+   "格斗家"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "头盔",
+    "name": "白金盔",
+    "group": 7,
+    "number": 9,
+    "requirements": {
+     "strength": 130
+    },
+    "defense": 20,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 46,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/10-7-9.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "白金护腿",
+    "group": 9,
+    "number": 9,
+    "requirements": {
+     "strength": 130
+    },
+    "defense": 22,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 45,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/10-9-9.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "白金铠",
+    "group": 8,
+    "number": 9,
+    "requirements": {
+     "strength": 130
+    },
+    "defense": 30,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 48,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士",
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/10-8-9.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +20"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 10%",
+     "使用双手武器时伤害增加 +30%",
+     "无视敌人防御力 +5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 11,
+  "name": "玄",
+  "nameEn": "Hyon",
+  "classes": [
+   "剑士"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "剑",
+    "name": "雷神之剑",
+    "group": 0,
+    "number": 14,
+    "requirements": {
+     "strength": 90,
+     "dexterity": 50
+    },
+    "defense": null,
+    "damage": [
+     59,
+     67
+    ],
+    "attackSpeed": 30,
+    "durability": 50,
+    "itemLevel": 59,
+    "options": [
+     "luck",
+     "physicalDamageOption",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "剑士",
+     "弓箭手",
+     "魔剑士"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "头盔",
+    "name": "龙王之盔",
+    "group": 7,
+    "number": 1,
+    "requirements": {
+     "strength": 120,
+     "dexterity": 30
+    },
+    "defense": 24,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 68,
+    "itemLevel": 57,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士"
+    ],
+    "image": "assets/sets/11-7-1.webp",
+    "ancient": 1
+   },
+   {
+    "slot": "靴子",
+    "name": "龙王之靴",
+    "group": 11,
+    "number": 1,
+    "requirements": {
+     "strength": 120,
+     "dexterity": 30
+    },
+    "defense": 15,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 68,
+    "itemLevel": 54,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/11-11-1.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "龙王护手",
+    "group": 10,
+    "number": 1,
+    "requirements": {
+     "strength": 120,
+     "dexterity": 30
+    },
+    "defense": 14,
+    "damage": null,
+    "attackSpeed": 6,
+    "durability": 68,
+    "itemLevel": 52,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/11-10-1.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "防御力增加 +25"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 10%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "技能攻击力增加 +20",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "增加暴击伤害+20",
+     "卓越伤害增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 12,
+  "name": "邪恶",
+  "nameEn": "Vicious",
+  "classes": [
+   "剑士"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "饰品",
+    "name": "地之指环",
+    "group": 13,
+    "number": 22,
+    "requirements": {
+     "level": 38
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 38,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/12-13-22.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "龙王之盔",
+    "group": 7,
+    "number": 1,
+    "requirements": {
+     "strength": 120,
+     "dexterity": 30
+    },
+    "defense": 24,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 68,
+    "itemLevel": 57,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士"
+    ],
+    "image": "assets/sets/12-7-1.webp",
+    "ancient": 2
+   },
+   {
+    "slot": "护腿",
+    "name": "龙王护腿",
+    "group": 9,
+    "number": 1,
+    "requirements": {
+     "strength": 120,
+     "dexterity": 30
+    },
+    "defense": 26,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 68,
+    "itemLevel": 55,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/12-9-1.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "龙王之铠",
+    "group": 8,
+    "number": 1,
+    "requirements": {
+     "strength": 120,
+     "dexterity": 30
+    },
+    "defense": 37,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 68,
+    "itemLevel": 59,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/12-8-1.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加伤害+15"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "双倍伤害率 10%",
+     "最小伤害增加+20",
+     "最大伤害增加+30",
+     "无视敌人防御力 +5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 13,
+  "name": "阿波罗",
+  "nameEn": "Apollo",
+  "classes": [
+   "魔法师"
+  ],
+  "pieceCount": 7,
+  "minPieces": 2,
+  "maxPieces": 7,
+  "pieces": [
+   {
+    "slot": "法杖",
+    "name": "骷髅杖",
+    "group": 5,
+    "number": 0,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": null,
+    "damage": [
+     3,
+     4
+    ],
+    "attackSpeed": 20,
+    "durability": null,
+    "itemLevel": 6,
+    "options": [
+     "luck",
+     "wizardryDamageOption",
+     "excellentWizardryAttack"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士",
+     "召唤"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "头盔",
+    "name": "革盔",
+    "group": 7,
+    "number": 2,
+    "requirements": {
+     "strength": 20
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 28,
+    "itemLevel": 5,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/13-7-2.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "革铠",
+    "group": 8,
+    "number": 2,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 7,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 28,
+    "itemLevel": 10,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "护腿",
+    "name": "革护腿",
+    "group": 9,
+    "number": 2,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 5,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 28,
+    "itemLevel": 8,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/13-9-2.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "革护手",
+    "group": 10,
+    "number": 2,
+    "requirements": {
+     "strength": 20
+    },
+    "defense": 2,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 28,
+    "itemLevel": 3,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/13-10-2.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "冰之项链",
+    "group": 13,
+    "number": 25,
+    "requirements": {
+     "level": 34
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 34,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentWizardryAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/13-13-25.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "魔法戒指",
+    "group": 13,
+    "number": 24,
+    "requirements": {
+     "level": 47
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 47,
+    "options": [
+     "ringOfMagicMana",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/13-13-24.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "精力增加+10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加魔法伤害+5%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "技能攻击力增加 +10"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "最大魔法值 +30"
+    ]
+   },
+   {
+    "pieces": 6,
+    "options": [
+     "增加最大生命+30"
+    ]
+   },
+   {
+    "pieces": 7,
+    "options": [
+     "增加最大AG +20",
+     "增加暴击伤害率 10%",
+     "卓越伤害率增加10%",
+     "精力增加+30"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 14,
+  "name": "巴纳克",
+  "nameEn": "Barnake",
+  "classes": [
+   "魔法师"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "头盔",
+    "name": "革盔",
+    "group": 7,
+    "number": 2,
+    "requirements": {
+     "strength": 20
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 28,
+    "itemLevel": 5,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/14-7-2.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "革护腿",
+    "group": 9,
+    "number": 2,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 5,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 28,
+    "itemLevel": 8,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/14-9-2.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "革靴",
+    "group": 11,
+    "number": 2,
+    "requirements": {
+     "strength": 20
+    },
+    "defense": 3,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 28,
+    "itemLevel": 4,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/14-11-2.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加魔法伤害+10%"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "精力增加+20",
+     "技能攻击力增加 +30",
+     "最大魔法值 +100"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 15,
+  "name": "伊维斯",
+  "nameEn": "Evis",
+  "classes": [
+   "魔法师",
+   "魔剑士"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "骷髅铠",
+    "group": 8,
+    "number": 4,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 13,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 22,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "护腿",
+    "name": "骷髅护腿",
+    "group": 9,
+    "number": 4,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 20,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/15-9-4.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "骷髅靴",
+    "group": 11,
+    "number": 4,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 6,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 16,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/15-11-4.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "风之项链",
+    "group": 13,
+    "number": 26,
+    "requirements": {
+     "level": 42
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 42,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/15-13-26.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加体力+20"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "增加魔法伤害+10%",
+     "双倍伤害率 5%",
+     "增加伤害成功率+50",
+     "AG获取率增加+5"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 16,
+  "name": "希利安",
+  "nameEn": "Sylion",
+  "classes": [
+   "魔法师"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "骷髅铠",
+    "group": 8,
+    "number": 4,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 13,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 22,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2
+   },
+   {
+    "slot": "护手",
+    "name": "骷髅护手",
+    "group": 10,
+    "number": 4,
+    "requirements": {
+     "strength": 20
+    },
+    "defense": 5,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 14,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/16-10-4.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "骷髅靴",
+    "group": 11,
+    "number": 4,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 6,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 16,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/16-11-4.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "骷髅之盔",
+    "group": 7,
+    "number": 4,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 9,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 30,
+    "itemLevel": 18,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/16-7-4.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "双倍伤害率 5%"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加暴击伤害率 5%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "防御力增加 +20",
+     "力量增加+50",
+     "敏捷增加+50",
+     "增加体力+50",
+     "精力增加+50"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 17,
+  "name": "赫拉",
+  "nameEn": "Heras",
+  "classes": [
+   "魔法师"
+  ],
+  "pieceCount": 6,
+  "minPieces": 2,
+  "maxPieces": 6,
+  "pieces": [
+   {
+    "slot": "盾",
+    "name": "骷髅之盾",
+    "group": 6,
+    "number": 6,
+    "requirements": {
+     "strength": 110
+    },
+    "defense": 5,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 34,
+    "itemLevel": 15,
+    "options": [
+     "luck",
+     "defenseRateOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "护腿",
+    "name": "魔王护腿",
+    "group": 9,
+    "number": 7,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 15,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 34,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/17-9-7.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "魔王铠",
+    "group": 8,
+    "number": 7,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 17,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 38,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/17-8-7.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "魔王之盔",
+    "group": 7,
+    "number": 7,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 13,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 32,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/17-7-7.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "魔王护手",
+    "group": 10,
+    "number": 7,
+    "requirements": {
+     "strength": 20
+    },
+    "defense": 8,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 28,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/17-10-7.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "魔王靴",
+    "group": 11,
+    "number": 7,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 9,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 30,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/17-11-7.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "力量增加+15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加魔法伤害+10%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "盾牌防御力增加 +5%"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "精力增加+15"
+    ]
+   },
+   {
+    "pieces": 6,
+    "options": [
+     "增加伤害成功率+50",
+     "增加暴击伤害率 10%",
+     "卓越伤害率增加10%",
+     "增加最大生命+50",
+     "最大魔法值 +50"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 18,
+  "name": "米内特",
+  "nameEn": "Minet",
+  "classes": [
+   "魔法师",
+   "魔剑士"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "护腿",
+    "name": "魔王护腿",
+    "group": 9,
+    "number": 7,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 15,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 34,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/18-9-7.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "魔王铠",
+    "group": 8,
+    "number": 7,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 17,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 38,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/18-8-7.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "魔王靴",
+    "group": 11,
+    "number": 7,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 9,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 36,
+    "itemLevel": 30,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/18-11-7.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "精力增加+30"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "防御力增加 +30",
+     "最大魔法值 +100",
+     "技能攻击力增加 +15"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 19,
+  "name": "阿努比斯",
+  "nameEn": "Anubis",
+  "classes": [
+   "魔法师"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "传说之铠",
+    "group": 8,
+    "number": 3,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 22,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 56,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "image": "assets/sets/19-8-3.webp",
+    "ancient": 1
+   },
+   {
+    "slot": "头盔",
+    "name": "传说之盔",
+    "group": 7,
+    "number": 3,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 50,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/19-7-3.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "传说护手",
+    "group": 10,
+    "number": 3,
+    "requirements": {
+     "strength": 20
+    },
+    "defense": 11,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 44,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/19-10-3.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "火之指环",
+    "group": 13,
+    "number": 21,
+    "requirements": {
+     "level": 30
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 30,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/19-13-21.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "双倍伤害率 10%"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "最大魔法值 +50"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "增加魔法伤害+10%",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "增加暴击伤害+20",
+     "卓越伤害增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 20,
+  "name": "艾尼斯",
+  "nameEn": "Enis",
+  "classes": [
+   "魔法师"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "传说之铠",
+    "group": 8,
+    "number": 3,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 22,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 56,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "image": "assets/sets/20-8-3.webp",
+    "ancient": 2
+   },
+   {
+    "slot": "头盔",
+    "name": "传说之盔",
+    "group": 7,
+    "number": 3,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 50,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/20-7-3.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "传说之靴",
+    "group": 11,
+    "number": 3,
+    "requirements": {
+     "strength": 30
+    },
+    "defense": 12,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 46,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/20-11-3.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "传说护腿",
+    "group": 9,
+    "number": 3,
+    "requirements": {
+     "strength": 40
+    },
+    "defense": 20,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 53,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔法师",
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/20-9-3.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 10%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "精力增加+30",
+     "增加魔法伤害+10%",
+     "无视敌人防御力 +5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 21,
+  "name": "刻托",
+  "nameEn": "Ceto",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 6,
+  "minPieces": 2,
+  "maxPieces": 6,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "藤靴",
+    "group": 11,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 2,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 5,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/21-11-10.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "藤护手",
+    "group": 10,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 2,
+    "damage": null,
+    "attackSpeed": 4,
+    "durability": 22,
+    "itemLevel": 4,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/21-10-10.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "藤盔",
+    "group": 7,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 6,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/21-7-10.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "藤护腿",
+    "group": 9,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 6,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 8,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/21-9-10.webp"
+   },
+   {
+    "slot": "剑",
+    "name": "西洋剑",
+    "group": 0,
+    "number": 2,
+    "requirements": {
+     "strength": 50,
+     "dexterity": 40
+    },
+    "defense": null,
+    "damage": [
+     9,
+     15
+    ],
+    "attackSpeed": 40,
+    "durability": 23,
+    "itemLevel": 9,
+    "options": [
+     "luck",
+     "physicalDamageOption",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "弓箭手",
+     "魔剑士",
+     "召唤"
+    ],
+    "ancient": 1
+   },
+   {
+    "slot": "饰品",
+    "name": "地之指环",
+    "group": 13,
+    "number": 22,
+    "requirements": {
+     "level": 38
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 38,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/21-13-22.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "敏捷增加+10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加最大生命+50"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "防御力增加 +20"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "盾牌防御力增加 +5%"
+    ]
+   },
+   {
+    "pieces": 6,
+    "options": [
+     "精力增加+10",
+     "增加最大生命+50",
+     "力量增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 22,
+  "name": "德雷克",
+  "nameEn": "Drake",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "藤靴",
+    "group": 11,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 2,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 5,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/22-11-10.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "藤铠",
+    "group": 8,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 8,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 10,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/22-8-10.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "藤盔",
+    "group": 7,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 6,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/22-7-10.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "藤护腿",
+    "group": 9,
+    "number": 10,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 60
+    },
+    "defense": 6,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 22,
+    "itemLevel": 8,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/22-9-10.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "敏捷增加+20"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加伤害+25"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "双倍伤害率 20%",
+     "防御力增加 +40",
+     "增加暴击伤害率 10%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 23,
+  "name": "盖亚",
+  "nameEn": "Gaia",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 5,
+  "minPieces": 2,
+  "maxPieces": 5,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "天蚕铠",
+    "group": 8,
+    "number": 11,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 70
+    },
+    "defense": 12,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 26,
+    "itemLevel": 20,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/23-8-11.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "天蚕护手",
+    "group": 10,
+    "number": 11,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 70
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": 8,
+    "durability": 26,
+    "itemLevel": 14,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/23-10-11.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "天蚕之盔",
+    "group": 7,
+    "number": 11,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 70
+    },
+    "defense": 8,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 26,
+    "itemLevel": 16,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/23-7-11.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "天蚕护腿",
+    "group": 9,
+    "number": 11,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 70
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 26,
+    "itemLevel": 18,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/23-9-11.webp"
+   },
+   {
+    "slot": "弓",
+    "name": "黄金石弩",
+    "group": 4,
+    "number": 9,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 90
+    },
+    "defense": null,
+    "damage": [
+     13,
+     19
+    ],
+    "attackSpeed": 40,
+    "durability": 26,
+    "itemLevel": 12,
+    "options": [
+     "luck",
+     "physicalDamageOption",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "最大魔法值 +25"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "力量增加+10"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "双倍伤害率 5%",
+     "敏捷增加+30",
+     "卓越伤害率增加10%",
+     "卓越伤害增加+10"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 24,
+  "name": "法塞",
+  "nameEn": "Fase",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "护手",
+    "name": "天蚕护手",
+    "group": 10,
+    "number": 11,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 70
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": 8,
+    "durability": 26,
+    "itemLevel": 14,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/24-10-11.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "天蚕护腿",
+    "group": 9,
+    "number": 11,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 70
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 26,
+    "itemLevel": 18,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/24-9-11.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "天蚕之靴",
+    "group": 11,
+    "number": 11,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 70
+    },
+    "defense": 4,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 26,
+    "itemLevel": 15,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/24-11-11.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加最大生命+100"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "最大魔法值 +100",
+     "防御力增加 +100"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 25,
+  "name": "奥丁",
+  "nameEn": "Odin",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 5,
+  "minPieces": 2,
+  "maxPieces": 5,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "风之铠",
+    "group": 8,
+    "number": 12,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 80
+    },
+    "defense": 16,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 32,
+    "itemLevel": 32,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/25-8-12.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "风之护手",
+    "group": 10,
+    "number": 12,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 80
+    },
+    "defense": 6,
+    "damage": null,
+    "attackSpeed": 10,
+    "durability": 32,
+    "itemLevel": 26,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/25-10-12.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "风之盔",
+    "group": 7,
+    "number": 12,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 80
+    },
+    "defense": 12,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 32,
+    "itemLevel": 28,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/25-7-12.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "风之护腿",
+    "group": 9,
+    "number": 12,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 80
+    },
+    "defense": 14,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 32,
+    "itemLevel": 30,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/25-9-12.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "风之靴",
+    "group": 11,
+    "number": 12,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 80
+    },
+    "defense": 7,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 32,
+    "itemLevel": 27,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/25-11-12.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "精力增加+15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加最大生命+50"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "增加伤害成功率+50"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "敏捷增加+30",
+     "最大魔法值 +50",
+     "无视敌人防御力 +5%",
+     "增加最大AG +50"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 26,
+  "name": "埃尔文",
+  "nameEn": "Elvian",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 2,
+  "minPieces": 2,
+  "maxPieces": 2,
+  "pieces": [
+   {
+    "slot": "护腿",
+    "name": "风之护腿",
+    "group": 9,
+    "number": 12,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 80
+    },
+    "defense": 14,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 32,
+    "itemLevel": 30,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/26-9-12.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "风之靴",
+    "group": 11,
+    "number": 12,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 80
+    },
+    "defense": 7,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 32,
+    "itemLevel": 27,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/26-11-12.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "敏捷增加+30",
+     "无视敌人防御力 +5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 27,
+  "name": "阿尔戈",
+  "nameEn": "Argo",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "精灵之铠",
+    "group": 8,
+    "number": 13,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 21,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 38,
+    "itemLevel": 44,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/27-8-13.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "精灵之护手",
+    "group": 10,
+    "number": 13,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 9,
+    "damage": null,
+    "attackSpeed": 4,
+    "durability": 38,
+    "itemLevel": 38,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/27-10-13.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "精灵之护腿",
+    "group": 9,
+    "number": 13,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 38,
+    "itemLevel": 42,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/27-9-13.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "最大伤害增加+20"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "技能攻击力增加 +25",
+     "增加最大AG +50",
+     "双倍伤害率 5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 28,
+  "name": "卡里斯",
+  "nameEn": "Karis",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 3,
+  "minPieces": 2,
+  "maxPieces": 3,
+  "pieces": [
+   {
+    "slot": "头盔",
+    "name": "精灵之盔",
+    "group": 7,
+    "number": 13,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 16,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 38,
+    "itemLevel": 40,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/28-7-13.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "精灵之靴",
+    "group": 11,
+    "number": 13,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 10,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 38,
+    "itemLevel": 40,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/28-11-13.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "精灵之护腿",
+    "group": 9,
+    "number": 13,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 38,
+    "itemLevel": 42,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/28-9-13.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +15"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 10%",
+     "增加暴击伤害率 10%",
+     "敏捷增加+40"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 29,
+  "name": "格温",
+  "nameEn": "Gywen",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 5,
+  "minPieces": 2,
+  "maxPieces": 5,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "女神之靴",
+    "group": 11,
+    "number": 14,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 16,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 45,
+    "itemLevel": 52,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/29-11-14.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "女神护手",
+    "group": 10,
+    "number": 14,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 15,
+    "damage": null,
+    "attackSpeed": 6,
+    "durability": 45,
+    "itemLevel": 50,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/29-10-14.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "女神之铠",
+    "group": 8,
+    "number": 14,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 29,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 45,
+    "itemLevel": 57,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/29-8-14.webp"
+   },
+   {
+    "slot": "弓",
+    "name": "银翼之弓",
+    "group": 4,
+    "number": 5,
+    "requirements": {
+     "strength": 30,
+     "dexterity": 100
+    },
+    "defense": null,
+    "damage": [
+     59,
+     71
+    ],
+    "attackSpeed": 40,
+    "durability": 48,
+    "itemLevel": 56,
+    "options": [
+     "luck",
+     "physicalDamageOption",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/29-4-5.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "紫晶项链",
+    "group": 13,
+    "number": 28,
+    "requirements": {
+     "level": 50
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 50,
+    "options": [
+     "pendantOfAbilityAg",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/29-13-28.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "敏捷增加+30"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "最小伤害增加+20"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "防御力增加 +20"
+    ]
+   },
+   {
+    "pieces": 5,
+    "options": [
+     "最大伤害增加+20",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "增加暴击伤害+20",
+     "卓越伤害增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 30,
+  "name": "阿鲁安",
+  "nameEn": "Aruan",
+  "classes": [
+   "弓箭手"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "女神之靴",
+    "group": 11,
+    "number": 14,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 16,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 45,
+    "itemLevel": 52,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/30-11-14.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "女神护腿",
+    "group": 9,
+    "number": 14,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 25,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 45,
+    "itemLevel": 54,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/30-9-14.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "女神之铠",
+    "group": 8,
+    "number": 14,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 29,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 45,
+    "itemLevel": 57,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/30-8-14.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "女神之盔",
+    "group": 7,
+    "number": 14,
+    "requirements": {
+     "strength": 40,
+     "dexterity": 80
+    },
+    "defense": 23,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 45,
+    "itemLevel": 53,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "弓箭手"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/30-7-14.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加伤害+10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 10%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "技能攻击力增加 +20",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "无视敌人防御力 +5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 31,
+  "name": "盖恩",
+  "nameEn": "Gaion",
+  "classes": [
+   "魔剑士"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "亚特兰蒂斯之靴",
+    "group": 11,
+    "number": 15,
+    "requirements": {
+     "strength": 150,
+     "dexterity": 70
+    },
+    "defense": 22,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 80,
+    "itemLevel": 72,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/31-11-15.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "亚特兰蒂斯之护腿",
+    "group": 9,
+    "number": 15,
+    "requirements": {
+     "strength": 150,
+     "dexterity": 70
+    },
+    "defense": 34,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 80,
+    "itemLevel": 74,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/31-9-15.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "亚特兰蒂斯之铠",
+    "group": 8,
+    "number": 15,
+    "requirements": {
+     "strength": 150,
+     "dexterity": 70
+    },
+    "defense": 44,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 80,
+    "itemLevel": 80,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔剑士"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/31-8-15.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "水之项链",
+    "group": 13,
+    "number": 27,
+    "requirements": {
+     "level": 46
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 46,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentWizardryAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/31-13-27.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "无视敌人防御力 +5%"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 15%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "技能攻击力增加 +15",
+     "卓越伤害率增加15%",
+     "卓越伤害增加+30",
+     "增加魔法伤害+10%",
+     "力量增加+30"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 32,
+  "name": "穆林",
+  "nameEn": "Muren",
+  "classes": [
+   "魔剑士"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "护手",
+    "name": "亚特兰蒂斯之护手",
+    "group": 10,
+    "number": 15,
+    "requirements": {
+     "strength": 150,
+     "dexterity": 70
+    },
+    "defense": 20,
+    "damage": null,
+    "attackSpeed": 6,
+    "durability": 80,
+    "itemLevel": 70,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/32-10-15.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "亚特兰蒂斯之护腿",
+    "group": 9,
+    "number": 15,
+    "requirements": {
+     "strength": 150,
+     "dexterity": 70
+    },
+    "defense": 34,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 80,
+    "itemLevel": 74,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/32-9-15.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "亚特兰蒂斯之铠",
+    "group": 8,
+    "number": 15,
+    "requirements": {
+     "strength": 150,
+     "dexterity": 70
+    },
+    "defense": 44,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 80,
+    "itemLevel": 80,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "魔剑士"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/32-8-15.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "火之指环",
+    "group": 13,
+    "number": 21,
+    "requirements": {
+     "level": 30
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 30,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/32-13-21.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "技能攻击力增加 +10"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加魔法伤害+10%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "双倍伤害率 10%",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "防御力增加 +25",
+     "使用双手武器时伤害增加 +20%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 33,
+  "name": "阿格尼斯",
+  "nameEn": "Agnis",
+  "classes": [
+   "圣导师"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "铠甲",
+    "name": "圣魂之铠",
+    "group": 8,
+    "number": 26,
+    "requirements": {
+     "strength": 77,
+     "dexterity": 21
+    },
+    "defense": 36,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 56,
+    "itemLevel": 78,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "圣导师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/33-8-26.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "圣魂护腿",
+    "group": 9,
+    "number": 26,
+    "requirements": {
+     "strength": 77,
+     "dexterity": 21
+    },
+    "defense": 26,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 56,
+    "itemLevel": 70,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "圣导师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/33-9-26.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "圣魂之盔",
+    "group": 7,
+    "number": 26,
+    "requirements": {
+     "strength": 77,
+     "dexterity": 21
+    },
+    "defense": 24,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 56,
+    "itemLevel": 66,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "圣导师"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/33-7-26.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "毒之指环",
+    "group": 13,
+    "number": 9,
+    "requirements": {
+     "level": 17
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 17,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/33-13-9.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "双倍伤害率 10%"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "防御力增加 +40"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "技能攻击力增加 +20",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "增加暴击伤害+20",
+     "卓越伤害增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 34,
+  "name": "布洛伊",
+  "nameEn": "Broy",
+  "classes": [
+   "圣导师"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "护腿",
+    "name": "圣魂护腿",
+    "group": 9,
+    "number": 26,
+    "requirements": {
+     "strength": 77,
+     "dexterity": 21
+    },
+    "defense": 26,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 56,
+    "itemLevel": 70,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "圣导师"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/34-9-26.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "圣魂护手",
+    "group": 10,
+    "number": 26,
+    "requirements": {
+     "strength": 77,
+     "dexterity": 21
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": 6,
+    "durability": 56,
+    "itemLevel": 57,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "圣导师"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/34-10-26.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "圣魂之靴",
+    "group": 11,
+    "number": 26,
+    "requirements": {
+     "strength": 77,
+     "dexterity": 21
+    },
+    "defense": 20,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 56,
+    "itemLevel": 60,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "圣导师"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/34-11-26.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "冰之项链",
+    "group": 13,
+    "number": 25,
+    "requirements": {
+     "level": 34
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 34,
+    "options": [
+     "jewelryHealthRecovery",
+     "excellentWizardryAttack"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/34-13-25.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加伤害+20"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "技能攻击力增加 +20"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "精力增加+30",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "无视敌人防御力 +5%",
+     "统率增加+30"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 35,
+  "name": "克罗诺",
+  "nameEn": "Chrono",
+  "classes": [
+   "召唤"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "头盔",
+    "name": "红翼之盔",
+    "group": 7,
+    "number": 40,
+    "requirements": {
+     "strength": 26,
+     "dexterity": 4
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 50,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/35-7-40.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "红翼之护腿",
+    "group": 9,
+    "number": 40,
+    "requirements": {
+     "strength": 35,
+     "dexterity": 7
+    },
+    "defense": 22,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 53,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/35-9-40.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "红翼之护手",
+    "group": 10,
+    "number": 40,
+    "requirements": {
+     "strength": 18,
+     "dexterity": 4
+    },
+    "defense": 13,
+    "damage": null,
+    "attackSpeed": 8,
+    "durability": 42,
+    "itemLevel": 44,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "召唤"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/35-10-40.webp"
+   },
+   {
+    "slot": "饰品",
+    "name": "魔法戒指",
+    "group": 13,
+    "number": 24,
+    "requirements": {
+     "level": 47
+    },
+    "defense": null,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 50,
+    "itemLevel": 47,
+    "options": [
+     "ringOfMagicMana",
+     "excellentDefense"
+    ],
+    "classes": [
+     "剑士",
+     "圣导师",
+     "魔法师",
+     "弓箭手",
+     "魔剑士",
+     "格斗家",
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/35-13-24.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "双倍伤害率 20%"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "防御力增加 +60"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "技能攻击力增加 +30",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "增加暴击伤害+20",
+     "卓越伤害增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 36,
+  "name": "塞梅登",
+  "nameEn": "Semeden",
+  "classes": [
+   "召唤"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "靴子",
+    "name": "红翼之靴",
+    "group": 11,
+    "number": 40,
+    "requirements": {
+     "strength": 25,
+     "dexterity": 4
+    },
+    "defense": 15,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 46,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/36-11-40.webp"
+   },
+   {
+    "slot": "护手",
+    "name": "红翼之护手",
+    "group": 10,
+    "number": 40,
+    "requirements": {
+     "strength": 18,
+     "dexterity": 4
+    },
+    "defense": 13,
+    "damage": null,
+    "attackSpeed": 8,
+    "durability": 42,
+    "itemLevel": 44,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/36-10-40.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "红翼之铠",
+    "group": 8,
+    "number": 40,
+    "requirements": {
+     "strength": 35,
+     "dexterity": 8
+    },
+    "defense": 28,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 56,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/36-8-40.webp"
+   },
+   {
+    "slot": "头盔",
+    "name": "红翼之盔",
+    "group": 7,
+    "number": 40,
+    "requirements": {
+     "strength": 26,
+     "dexterity": 4
+    },
+    "defense": 18,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 42,
+    "itemLevel": 50,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "召唤"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/36-7-40.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加魔法伤害+15%"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "技能攻击力增加 +25"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "精力增加+30",
+     "增加暴击伤害率 15%",
+     "卓越伤害率增加15%",
+     "无视敌人防御力 +5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 37,
+  "name": "织女",
+  "nameEn": "Vega",
+  "classes": [
+   "格斗家"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "剑",
+    "name": "神圣火焰拳刃",
+    "group": 0,
+    "number": 32,
+    "requirements": {
+     "strength": 85,
+     "dexterity": 35
+    },
+    "defense": null,
+    "damage": [
+     52,
+     58
+    ],
+    "attackSpeed": 25,
+    "durability": 65,
+    "itemLevel": 52,
+    "options": [
+     "luck",
+     "physicalDamageOption",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "image": "assets/sets/37-0-32.webp",
+    "ancient": 1
+   },
+   {
+    "slot": "头盔",
+    "name": "神圣火焰之盔",
+    "group": 7,
+    "number": 59,
+    "requirements": {
+     "strength": 85,
+     "vitality": 75
+    },
+    "defense": 24,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 52,
+    "itemLevel": 54,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/37-7-59.webp"
+   },
+   {
+    "slot": "铠甲",
+    "name": "神圣火焰之铠",
+    "group": 8,
+    "number": 59,
+    "requirements": {
+     "strength": 85,
+     "vitality": 75
+    },
+    "defense": 43,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 52,
+    "itemLevel": 66,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/37-8-59.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "神圣火焰护腿",
+    "group": 9,
+    "number": 59,
+    "requirements": {
+     "strength": 85,
+     "vitality": 75
+    },
+    "defense": 33,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 52,
+    "itemLevel": 62,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/37-9-59.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "增加伤害成功率+50"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "增加体力+50"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "最大伤害增加+30",
+     "卓越伤害率增加15%",
+     "双倍伤害率 5%",
+     "无视敌人防御力 +5%"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ },
+ {
+  "id": 38,
+  "name": "查默",
+  "nameEn": "Chamer",
+  "classes": [
+   "格斗家"
+  ],
+  "pieceCount": 4,
+  "minPieces": 2,
+  "maxPieces": 4,
+  "pieces": [
+   {
+    "slot": "剑",
+    "name": "神圣火焰拳刃",
+    "group": 0,
+    "number": 32,
+    "requirements": {
+     "strength": 85,
+     "dexterity": 35
+    },
+    "defense": null,
+    "damage": [
+     52,
+     58
+    ],
+    "attackSpeed": 25,
+    "durability": 65,
+    "itemLevel": 52,
+    "options": [
+     "luck",
+     "physicalDamageOption",
+     "excellentPhysicalAttack"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "image": "assets/sets/38-0-32.webp",
+    "ancient": 2
+   },
+   {
+    "slot": "铠甲",
+    "name": "神圣火焰之铠",
+    "group": 8,
+    "number": 59,
+    "requirements": {
+     "strength": 85,
+     "vitality": 75
+    },
+    "defense": 43,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 52,
+    "itemLevel": 66,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/38-8-59.webp"
+   },
+   {
+    "slot": "护腿",
+    "name": "神圣火焰护腿",
+    "group": 9,
+    "number": 59,
+    "requirements": {
+     "strength": 85,
+     "vitality": 75
+    },
+    "defense": 33,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 52,
+    "itemLevel": 62,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "ancient": 2,
+    "image": "assets/sets/38-9-59.webp"
+   },
+   {
+    "slot": "靴子",
+    "name": "神圣火焰之靴",
+    "group": 11,
+    "number": 59,
+    "requirements": {
+     "strength": 85,
+     "vitality": 75
+    },
+    "defense": 20,
+    "damage": null,
+    "attackSpeed": null,
+    "durability": 52,
+    "itemLevel": 50,
+    "options": [
+     "luck",
+     "defenseOption",
+     "excellentDefense"
+    ],
+    "classes": [
+     "格斗家"
+    ],
+    "ancient": 1,
+    "image": "assets/sets/38-11-59.webp"
+   }
+  ],
+  "thresholds": [
+   {
+    "pieces": 2,
+    "options": [
+     "防御力增加 +50"
+    ]
+   },
+   {
+    "pieces": 3,
+    "options": [
+     "双倍伤害率 5%"
+    ]
+   },
+   {
+    "pieces": 4,
+    "options": [
+     "增加伤害+30",
+     "增加暴击伤害+30",
+     "卓越伤害率增加15%",
+     "技能攻击力增加 +30",
+     "卓越伤害增加+20"
+    ]
+   }
+  ],
+  "source": {
+   "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
+   "maps": [
+    "Tarkan（死亡沙漠）",
+    "Icarus（天空之城）",
+    "Kalima 1–7（卡利玛神庙）",
+    "Aida（幽暗森林）",
+    "Kanturu I / III（坎特鲁）",
+    "Barracks / Refuge（巴卡斯）",
+    "Swamp（安宁池）",
+    "LaCleon（冰霜之城）",
+    "Vulcanus（囚禁之岛）",
+    "Karutan 1–2（卡伦特）"
+   ],
+   "note": "混沌城堡与宝箱掉落暂未列入",
+   "text": "当前远古套装来自 高级野外远古掉落、BOSS、混沌城堡与宝箱掉落（暂未上线，敬请期待）"
+  }
+ }
+]

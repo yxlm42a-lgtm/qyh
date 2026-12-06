@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>远古装备 · 群英会 MU ONLINE</title>
+<meta name="description" content="群英会 MU ONLINE 远古套装图鉴：38 套远古装备的部件、职业、获取途径、起效件数与套装属性。">
+<meta name="keywords" content="群英会,MU ONLINE,远古套装,套装属性,艾尼斯,海伯利安,卓越装备,S6E3">
+<meta name="theme-color" content="#070A10">
+<link rel="canonical" href="https://yxlm42a-lgtm.github.io/qyh/sets.html">
+<link rel="icon" href="assets/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="群英会 MU ONLINE">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="远古装备 · 群英会 MU ONLINE">
+<meta property="og:description" content="38 套远古套装：部件、职业、获取途径、2 件起效与全套属性。">
+<meta property="og:url" content="https://yxlm42a-lgtm.github.io/qyh/sets.html">
+<meta property="og:image" content="https://yxlm42a-lgtm.github.io/qyh/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/sets.css">
+<script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
+</head>
+<body class="sets-page">
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head" id="siteHead">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="群英会 MU ONLINE 首页">
+      <span class="brand-mark" aria-hidden="true"><span>群</span></span>
+      <span class="brand-text"><strong>群英会</strong><em>MU ONLINE · S6E3</em></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="gameplay.html">玩法</a>
+      <a href="sets.html" class="is-active" aria-current="page">装备</a>
+      <a href="ranking.html">排行</a>
+      <a href="schedule.html">日程</a>
+      <a href="notices.html">公告</a>
+      <a class="nav-dl" data-download href="download.html">下载</a>
+      <a class="nav-reg" href="register.html">注册</a>
+    </nav>
+    <a class="head-reg" href="register.html">注册账号</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="sets-hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="eyebrow-line"></span>ANCIENT EQUIPMENT<span class="eyebrow-line"></span></p>
+      <h1 class="sets-title">远古装备</h1>
+      <p class="sets-sub">38 套远古套装 · 2 件起效 · 全套满属性</p>
+      <p class="sets-lead">查看每套的部件、适用职业、获取途径与套装属性。拖动件数滑杆，看看 2 件、3 件直到全套分别激活什么。</p>
+      <ul class="sets-stats">
+        <li><strong>38</strong><span>套装</span></li>
+        <li><strong>2</strong><span>件起效</span></li>
+        <li><strong>7</strong><span>职业</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sets-body">
+    <div class="wrap">
+      <div class="sets-toolbar">
+        <div class="set-tabs" id="setTabs" role="tablist" aria-label="按职业筛选">
+          <button type="button" class="is-active" data-class="all" role="tab" aria-selected="true">全部</button>
+          <button type="button" data-class="剑士" role="tab" aria-selected="false">剑士</button>
+          <button type="button" data-class="魔法师" role="tab" aria-selected="false">魔法师</button>
+          <button type="button" data-class="弓箭手" role="tab" aria-selected="false">弓箭手</button>
+          <button type="button" data-class="魔剑士" role="tab" aria-selected="false">魔剑士</button>
+          <button type="button" data-class="圣导师" role="tab" aria-selected="false">圣导师</button>
+          <button type="button" data-class="召唤" role="tab" aria-selected="false">召唤</button>
+          <button type="button" data-class="格斗家" role="tab" aria-selected="false">格斗家</button>
+        </div>
+        <label class="set-search">
+          <span class="sr-only">搜索套装</span>
+          <input id="setSearch" type="search" placeholder="搜索套装或部件…" autocomplete="off">
+        </label>
+      </div>
+
+      <p class="sets-count" id="setCount" aria-live="polite">正在读取套装数据…</p>
+      <div class="set-grid" id="setGrid"></div>
+      <p class="sets-empty" id="setEmpty" hidden>没有匹配的套装。</p>
+    </div>
+  </section>
+
+  <section class="sets-source">
+    <div class="wrap source-in">
+      <div>
+        <h2>获取途径</h2>
+        <p>当前远古套装来自 <b>高级野外远古掉落</b>、<b>BOSS</b>、<b>混沌城堡与宝箱掉落</b>（暂未上线，敬请期待）。</p>
+      </div>
+      <ul class="source-maps" id="sourceMaps"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <span class="brand-mark sm" aria-hidden="true"><span>群</span></span>
+      <div><strong>群英会 MU ONLINE</strong><em>SEASON 6 · EPISODE 3 · LONG-TERM OVERSEAS SERVER</em></div>
+    </div>
+    <nav class="foot-nav" aria-label="页脚导航">
+      <a href="gameplay.html">玩法</a>
+      <a href="sets.html">远古装备</a>
+      <a href="ranking.html">排行榜</a>
+      <a href="schedule.html">活动日程</a>
+      <a href="notices.html">公告</a>
+      <a href="download.html">客户端下载</a>
+      <a href="register.html">注册账号</a>
+    </nav>
+    <p class="foot-note" data-footer>群英会 · 祝各位勇士游戏愉快</p>
+    <p class="foot-legal">本站为《群英会 MU ONLINE》玩家宣传站点，与 Webzen 及 MU Online 官方无关。游戏画面与名称版权归原权利人所有。</p>
+  </div>
+</footer>
+
+<div class="set-modal" id="setModal" hidden>
+  <div class="set-modal-backdrop" data-close></div>
+  <section class="set-modal-panel" role="dialog" aria-modal="true" aria-labelledby="setModalTitle" tabindex="-1">
+    <button class="set-modal-close" type="button" data-close aria-label="关闭">×</button>
+    <header class="set-modal-head">
+      <div class="set-emblem lg" aria-hidden="true" data-emblem></div>
+      <div>
+        <p class="set-modal-kicker" data-kicker>ANCIENT SET</p>
+        <h2 id="setModalTitle" data-title>—</h2>
+        <p class="set-modal-en" data-en>—</p>
+        <div class="set-tags" data-classes></div>
+      </div>
+    </header>
+
+    <div class="set-modal-body">
+      <div class="set-progress">
+        <div class="set-progress-head">
+          <strong>已穿戴件数</strong>
+          <output id="pieceOutput" for="pieceRange">2 件</output>
+        </div>
+        <input id="pieceRange" type="range" min="2" max="2" value="2" step="1" aria-label="已穿戴件数">
+        <div class="set-progress-scale" data-scale></div>
+        <p class="set-full-hint" data-full-hint></p>
+      </div>
+
+      <div class="set-options">
+        <h3>套装属性</h3>
+        <ul class="set-option-list" data-options></ul>
+      </div>
+
+      <div class="set-pieces">
+        <h3>部件 <span data-piece-count>0</span> 件</h3>
+        <div class="set-piece-grid" data-piece-grid></div>
+      </div>
+
+      <div class="set-source-panel">
+        <h3>获取途径</h3>
+        <p data-source></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+<script src="js/sets.js"></script>
+</body>
+</html>
