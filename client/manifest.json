@@ -1,7 +1,7 @@
-{
-  "version": "1.0.3.1",
-  "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.3.1/client-1.0.3.1.zip",
-  "sha256": "73a9ec034542d98679561834688da7a243c744ab1ef2e610bd452546fae6eb68",
-  "size": 562354859,
-  "notes": "1.0.3.1：MU Helper 技能选择飞窗悬停显示原生 tooltip（颜色/加粗、伤害/范围/魔法/AG/冷却/说明），炎狼等离子风暴不再出现在技能网格/选择器；仓库恢复六页页签；登录器、客户端、更新器自动同步服务器地址，老版本升级后无需手动改配置。"
+﻿{
+    "version":  "1.0.5",
+    "url":  "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.5/client-1.0.5.zip",
+    "sha256":  "49f199079c2385dfa238bd7d0f774510cb4e67b46eb0994a032aacc4bd27eff1",
+    "size":  558403253,
+    "notes":  "X商店单币积分、角色积分支付、中文界面、里奥转生确认、装备属性中文化"
 }
