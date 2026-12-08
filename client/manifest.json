@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.5",
-    "url":  "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.5/client-1.0.5.zip",
-    "sha256":  "49f199079c2385dfa238bd7d0f774510cb4e67b46eb0994a032aacc4bd27eff1",
-    "size":  558403253,
-    "notes":  "X商店单币积分、角色积分支付、中文界面、里奥转生确认、装备属性中文化"
+    "version": "1.0.6",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.6/ClientBeta-1.0.6.zip",
+    "sha256": "6BF1757243F5BAFDFD4D08302B9081616710FBEA9253DBC56B12CD43177F98EF",
+    "size": 558412115,
+    "notes": "离线挂机、离线实体摊位、官网2.0/2.1升级、野外出怪与套装名调整"
 }
