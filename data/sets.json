@@ -209,7 +209,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/1-13-8.webp",
@@ -261,9 +261,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -430,9 +430,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -566,9 +566,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -700,9 +700,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -865,7 +865,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/5-13-12.webp",
@@ -905,9 +905,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -1107,9 +1107,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -1273,7 +1273,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/7-13-13.webp",
@@ -1312,9 +1312,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -1410,9 +1410,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -1545,7 +1545,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/9-13-23.webp",
@@ -1576,7 +1576,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/9-13-9.webp",
@@ -1616,9 +1616,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -1747,9 +1747,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -1916,9 +1916,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -1967,7 +1967,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/12-13-22.webp",
@@ -2084,9 +2084,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -2135,7 +2135,7 @@
     "classes": [
      "魔法师",
      "魔剑士",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "baseName": "骷髅杖",
@@ -2271,7 +2271,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/13-13-25.webp",
@@ -2302,7 +2302,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/13-13-24.webp",
@@ -2354,9 +2354,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -2481,9 +2481,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -2613,7 +2613,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/15-13-26.webp",
@@ -2647,9 +2647,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -2808,9 +2808,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -3038,9 +3038,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -3167,9 +3167,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -3298,7 +3298,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/19-13-21.webp",
@@ -3333,9 +3333,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -3493,9 +3493,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -3655,7 +3655,7 @@
      "圣导师",
      "弓箭手",
      "魔剑士",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "baseName": "西洋剑",
@@ -3685,7 +3685,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/21-13-22.webp",
@@ -3730,9 +3730,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -3891,9 +3891,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -4088,9 +4088,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -4215,9 +4215,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -4410,9 +4410,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -4504,9 +4504,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -4632,9 +4632,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -4760,9 +4760,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -4922,7 +4922,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/29-13-28.webp",
@@ -4963,9 +4963,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -5125,9 +5125,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -5257,7 +5257,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/31-13-27.webp",
@@ -5292,9 +5292,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -5424,7 +5424,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/32-13-21.webp",
@@ -5459,9 +5459,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -5591,7 +5591,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/33-13-9.webp",
@@ -5626,9 +5626,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -5758,7 +5758,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/34-13-25.webp",
@@ -5793,9 +5793,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -5814,7 +5814,7 @@
   "name": "露茜的红翼套装",
   "nameEn": "Chrono",
   "classes": [
-   "召唤"
+   "召唤术师"
   ],
   "pieceCount": 4,
   "minPieces": 2,
@@ -5840,7 +5840,7 @@
      "excellentDefense"
     ],
     "classes": [
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/35-7-40.webp",
@@ -5867,7 +5867,7 @@
      "excellentDefense"
     ],
     "classes": [
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/35-9-40.webp",
@@ -5894,7 +5894,7 @@
      "excellentDefense"
     ],
     "classes": [
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 1,
     "image": "assets/sets/35-10-40.webp",
@@ -5925,7 +5925,7 @@
      "弓箭手",
      "魔剑士",
      "格斗家",
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/35-13-24.webp",
@@ -5960,9 +5960,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -5981,7 +5981,7 @@
   "name": "露茜的强化红翼套装",
   "nameEn": "Semeden",
   "classes": [
-   "召唤"
+   "召唤术师"
   ],
   "pieceCount": 4,
   "minPieces": 2,
@@ -6007,7 +6007,7 @@
      "excellentDefense"
     ],
     "classes": [
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/36-11-40.webp",
@@ -6034,7 +6034,7 @@
      "excellentDefense"
     ],
     "classes": [
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/36-10-40.webp",
@@ -6061,7 +6061,7 @@
      "excellentDefense"
     ],
     "classes": [
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/36-8-40.webp",
@@ -6088,7 +6088,7 @@
      "excellentDefense"
     ],
     "classes": [
-     "召唤"
+     "召唤术师"
     ],
     "ancient": 2,
     "image": "assets/sets/36-7-40.webp",
@@ -6122,9 +6122,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -6287,9 +6287,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
@@ -6453,9 +6453,9 @@
   "source": {
    "label": "高级野外远古掉落、BOSS、混沌城堡与宝箱掉落",
    "maps": [
-    "Tarkan（死亡沙漠）",
-    "Icarus（天空之城）",
-    "Kalima 1–7（卡利玛神庙）",
+    "死亡沙漠",
+    "天空之城",
+    "卡利玛神庙 1–7",
     "Aida（幽暗森林）",
     "Kanturu I / III（坎特鲁）",
     "Barracks / Refuge（巴卡斯）",
