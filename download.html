@@ -102,6 +102,7 @@
       <a class="btn btn-cyan" href="register.html"><svg aria-hidden="true"><use href="#i-user"></use></svg>先注册账号</a>
     </div>
     <p class="dl-note">下载由 GitHub Releases 提供。如果按钮显示「客户端准备中」，说明安装包还没上传，请先看公告。</p>
+    <p class="dl-note"><a href="#smartscreen">首次打开被 Windows 拦截？查看两步解决</a></p>
   </div>
 
   <div class="dl-side">
@@ -124,6 +125,32 @@
   </div>
 </div>
 
+<div class="card ss-guide" id="smartscreen" style="margin-top:16px">
+  <p class="kicker">WINDOWS 提示</p>
+  <h2>首次打开被“Windows 已保护你的电脑”拦住？</h2>
+  <p>这是 Windows 对未签名程序的默认提示，不代表文件有毒。按下面两步继续即可，以后更新再弹出也这样处理。</p>
+  <div class="ss-grid">
+    <div class="ss-step">
+      <div class="ss-step-title"><span>1</span>先点“更多信息”</div>
+      <div class="ss-dialog">
+        <h4>Windows 已保护你的电脑</h4>
+        <p>Microsoft Defender SmartScreen 阻止了无法识别的应用启动。</p>
+        <p class="ss-more">更多信息</p>
+        <div class="ss-buttons"><span class="ss-btn">不运行</span></div>
+      </div>
+    </div>
+    <div class="ss-step">
+      <div class="ss-step-title"><span>2</span>再点“仍要运行”</div>
+      <div class="ss-dialog">
+        <h4>Windows 已保护你的电脑</h4>
+        <p>应用：奇迹登录器.exe<br>发行者：发布者未知</p>
+        <div class="ss-buttons"><span class="ss-btn primary">仍要运行</span><span class="ss-btn">不运行</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="note">不要点“不运行”。点完“仍要运行”后，登录器会正常打开，再点“连接”进游戏。</p>
+</div>
+
 <div class="content-grid" style="margin-top:16px">
   <div class="card">
     <h2>以后怎么更新</h2>
@@ -140,6 +167,10 @@
     <details>
       <summary>登录界面连不上？</summary>
       <p>检查网络；服务器维护时首页会显示「维护中」。</p>
+    </details>
+    <details>
+      <summary>Windows 提示“已保护你的电脑”怎么办？</summary>
+      <p>点提示里的“更多信息”，再点“仍要运行”即可。图文步骤见上方 <a href="#smartscreen">首次打开说明</a>。</p>
     </details>
     <details>
       <summary>账号密码规则？</summary>
