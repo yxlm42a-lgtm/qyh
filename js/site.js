@@ -255,7 +255,10 @@
     });
 
     // 下载链接
-    document.querySelectorAll('[data-download]').forEach(node => {
+    // [data-download] 是站内「下载」入口：保持它指向 download.html，让玩家先看到安装步骤和
+    // Windows SmartScreen（未签名程序）的首次打开说明；只有下载页自己的大按钮
+    // [data-download-direct] 才直接指向 zip 直链。
+    document.querySelectorAll('[data-download-direct]').forEach(node => {
       if (cfg.downloadUrl) {
         node.href = cfg.downloadUrl;
       } else {
