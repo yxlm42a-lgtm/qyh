@@ -1,7 +1,7 @@
 {
-    "version": "1.0.6",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.6/ClientBeta-1.0.6.zip",
-    "sha256": "6BF1757243F5BAFDFD4D08302B9081616710FBEA9253DBC56B12CD43177F98EF",
-    "size": 558412115,
-    "notes": "离线挂机、离线实体摊位、官网2.0/2.1升级、野外出怪与套装名调整"
+    "version": "1.0.7",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.7/ClientBeta-1.0.7.zip",
+    "sha256": "26694F6F925BA820C249F4B01E478EC4A359CCF4D1E9D2B49A1AA1A64B9F7FD1",
+    "size": 876646088,
+    "notes": "五重箭穿透、排行榜6页签、装备槽命中修正、聊天合并与颜色、登录器多开3开、音效与BGM补齐"
 }
