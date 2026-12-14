@@ -1,7 +1,7 @@
 {
-    "version": "1.0.7",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.7/ClientBeta-1.0.7.zip",
-    "sha256": "26694F6F925BA820C249F4B01E478EC4A359CCF4D1E9D2B49A1AA1A64B9F7FD1",
-    "size": 876646088,
-    "notes": "五重箭穿透、排行榜6页签、装备槽命中修正、聊天合并与颜色、登录器多开3开、音效与BGM补齐"
+    "version": "1.0.8",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.8/ClientBeta-1.0.8.zip",
+    "sha256": "8F66273F46C1926BE95DED8ABA0FDD243CD237898478760C0130D1DE84C29D76",
+    "size": 830855285,
+    "notes": "称号页进度实时刷新；宝箱与昆顿宝箱支持叠放显示数量；血瓶/材料/卓越装备可丢弃；弓手面板公式更新；新建角色可选全职业；X 商城脚本自动同步。"
 }
