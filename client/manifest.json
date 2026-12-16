@@ -1,9 +1,9 @@
 {
     "version": "1.0.9",
     "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.9/ClientBeta-1.0.9.zip",
-    "sha256": "6bee17ecb54f1d485f875c1f64c2ecc9f2be704ca8e4f30132de0c1ff41c6c61",
-    "size": 833697905,
-    "notes": "活动日程时间修正；BOSS 名单扩充并改中文名；狼魂要塞地图名修正；失落地图可丢弃进卡利玛；宝箱可被助手拾取；新版增量更新器（本版为完整包，之后支持增量更新）",
+    "sha256": "3B4822761ADCD4D196A8D892AA8A086B586891E47A3CF95BB19E0F5B5B091E79",
+    "size": 833698362,
+    "notes": "活动日程时间修正；BOSS 名单扩充并改中文名；狼魂要塞地图名修正；失落地图可丢弃进卡利玛；宝箱可被助手拾取；登录器更新修复；新版增量更新器",
     "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.0.9/",
     "files": [
         {
@@ -20,6 +20,11 @@
             "path": "Main.exe",
             "size": 36870656,
             "sha256": "adef5ad2d09077ab673655cfb85e1667f3b645c47fc2dfa7f9ee6656424122bb"
+        },
+        {
+            "path": "奇迹登录器.exe",
+            "size": 132096,
+            "sha256": "4c2e3fbb0f778c6e7533f9b35590d8d4964ee5e21a1b26dd8d451c570493eaf8"
         }
     ]
 }
