@@ -1,7 +1,25 @@
 {
-    "version": "1.0.8",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.8/ClientBeta-1.0.8.zip",
-    "sha256": "8F66273F46C1926BE95DED8ABA0FDD243CD237898478760C0130D1DE84C29D76",
-    "size": 830855285,
-    "notes": "称号页进度实时刷新；宝箱与昆顿宝箱支持叠放显示数量；血瓶/材料/卓越装备可丢弃；弓手面板公式更新；新建角色可选全职业；X 商城脚本自动同步。"
+    "version": "1.0.9",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.0.9/ClientBeta-1.0.9.zip",
+    "sha256": "6bee17ecb54f1d485f875c1f64c2ecc9f2be704ca8e4f30132de0c1ff41c6c61",
+    "size": 833697905,
+    "notes": "活动日程时间修正；BOSS 名单扩充并改中文名；狼魂要塞地图名修正；失落地图可丢弃进卡利玛；宝箱可被助手拾取；新版增量更新器（本版为完整包，之后支持增量更新）",
+    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.0.9/",
+    "files": [
+        {
+            "path": "ClientUpdater.dll",
+            "size": 51200,
+            "sha256": "1f2ff8cc0080758ee3763a788198f9c6d0b9015f895cadd9571928e978966ae8"
+        },
+        {
+            "path": "Data/Items/Group14_Potion.json",
+            "size": 150263,
+            "sha256": "60d28a5d38009872ac47b28be162ca00f317f9c13728dc9a69f2a81a675373cd"
+        },
+        {
+            "path": "Main.exe",
+            "size": 36870656,
+            "sha256": "adef5ad2d09077ab673655cfb85e1667f3b645c47fc2dfa7f9ee6656424122bb"
+        }
+    ]
 }
