@@ -1,15 +1,15 @@
 {
-    "version": "1.1.1",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.1/ClientBeta-1.1.1.zip",
-    "sha256": "2be9dfea9b03c17018d568d3b950380288c854fc10c62bc499e025eedf188004",
-    "size": 876648227,
-    "notes": "宝箱图标统一并逐级发光；恶魔广场转生按等级选层；商城宝箱可丢弃；宝箱+1~+3不出带孔装备；技能概率翻倍；紫色装备带镶孔；BOSS 名单与存活/重生显示修正；活动地图出怪 1.5 倍；更新器改为免 .NET 单文件",
-    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.1/",
+    "version": "1.1.2",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.2/ClientBeta-1.1.2.zip",
+    "sha256": "b1a05601638a424b79a5c9b26079f3438f27762e69deb7d74ff6cadf562291c9",
+    "size": 880992963,
+    "notes": "血色城堡转生按当前等级选层（仅400级/大师开放第8城堡）；服务端：新手包账号级一次领取、卡利玛门票严格等级分段、卡利玛每层BOSS 1只、BOSS重生计时持久化、猛兽的脚甲掉率调整",
+    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.2/",
     "files": [
         {
             "path": "Main.exe",
             "size": 36871168,
-            "sha256": "bd34efbe66c15dbcd0f875591fdcc5449efa5d67a6548cfbb46b60ab33da9832"
+            "sha256": "8113e187f1d5871d0afcdf4d6a4c992c8ee888bf5f38dfb713897b7e94df839b"
         }
     ]
 }
