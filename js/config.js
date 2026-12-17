@@ -11,7 +11,7 @@ window.SITE_CONFIG = {
   downloadUrlBackup: "",
   // 客户端的版本号与大小，显示在下载按钮下面，留空可隐藏。
   clientVersion: "1.1.1",
-  clientSize: "（约 795 MB）",
+  clientSize: "（约 836 MB）",
 
   // 注册服务地址（PublicRegistration，部署在 VPS 的 8090）；留空则显示“请联系管理员开号”。
   // 管理后台 5000 仍然只监听 127.0.0.1，玩家只接触这个 8090 注册入口。
