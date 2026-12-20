@@ -1,20 +1,25 @@
 {
-    "version": "1.1.3",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.3/ClientBeta-1.1.3.zip",
-    "sha256": "a641b7b728ceb57f73afe8126b419457e89738eceda295ada88ad727840bcf89",
-    "size": 880992971,
-    "notes": "五重箭每段伤害提升至100%（5段共500%）；多重箭大师树节点替换为五重箭强化/精通，图标名称描述同步，原有大师加点自动保留并作用于五重箭",
-    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.3/",
+    "version": "1.1.4",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.4/ClientBeta-1.1.4.zip",
+    "sha256": "2de08edc301084222082db226f286c4c3d69b278a21f9d1ca4c9ab17a22c18e3",
+    "size": 880992941,
+    "notes": "修复弓手大师树节点显示与技能可用性：恢复 414/418 节点，名称/描述改为五重箭强化/精通；五重箭每段伤害100%（5段500%），原有大师加点保留并作用于五重箭",
+    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.4/",
     "files": [
         {
             "path": "Data/Local/MasterSkillTooltips.zh-CN.json",
-            "size": 70802,
-            "sha256": "7f673798fa8aae369b53e405df2b28e85f1df9d2bc0d18a71625af036d668e3d"
+            "size": 70762,
+            "sha256": "966c8032eee6797f0b656bf8d35638195d683d8930cc0a4599a1e10398ad7e6a"
         },
         {
             "path": "Data/Local/MasterSkillTreeData.bmd",
             "size": 12292,
-            "sha256": "ee2df9dcab1c4ab685481fbc70c689dcf91b6fb7bec71a411d0c3b4e12a7ad65"
+            "sha256": "f788a755320ee272565023f278974069245b0b77495c0564f495b4598695a032"
+        },
+        {
+            "path": "Data/Local/SkillNames.zh-CN.json",
+            "size": 12436,
+            "sha256": "85205c08f4c319960004f6de88e2498573ec8c15b04a95307a0e6667443241d9"
         }
     ]
 }
