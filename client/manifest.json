@@ -1,25 +1,30 @@
 {
-    "version": "1.1.4",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.4/ClientBeta-1.1.4.zip",
-    "sha256": "2de08edc301084222082db226f286c4c3d69b278a21f9d1ca4c9ab17a22c18e3",
-    "size": 880992941,
-    "notes": "修复弓手大师树节点显示与技能可用性：恢复 414/418 节点，名称/描述改为五重箭强化/精通；五重箭每段伤害100%（5段500%），原有大师加点保留并作用于五重箭",
-    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.4/",
+    "version": "1.1.5",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.5/ClientBeta-1.1.5.zip",
+    "sha256": "9da9b58298349b0d0472ea3e1720141f6c93c6d21971883976f229b13a336514",
+    "size": 880993623,
+    "notes": "新增 POW 怒气系统：击杀怪物积攒怒气（普通+1/BOSS+10），满100后下次攻击触发额外爆气伤害与爆气动画，右下角显示 POW 怒气条；全职业生效",
+    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.5/",
     "files": [
         {
-            "path": "Data/Local/MasterSkillTooltips.zh-CN.json",
-            "size": 70762,
-            "sha256": "966c8032eee6797f0b656bf8d35638195d683d8930cc0a4599a1e10398ad7e6a"
+            "path": "Data/Interface/RmlUi/main_frame.rml",
+            "size": 12786,
+            "sha256": "6d8abef71d9d88a77bb95b91dc2a5f7dca19c3125bce045cf21b0bf2d1c546a8"
         },
         {
-            "path": "Data/Local/MasterSkillTreeData.bmd",
-            "size": 12292,
-            "sha256": "f788a755320ee272565023f278974069245b0b77495c0564f495b4598695a032"
+            "path": "Data/Interface/RmlUi/themes/legacy/base.rcss",
+            "size": 24987,
+            "sha256": "40376a49db33e00a10a0d1c0994732b4ed17fbf24599b8bfbebdafe83831da10"
         },
         {
-            "path": "Data/Local/SkillNames.zh-CN.json",
-            "size": 12436,
-            "sha256": "85205c08f4c319960004f6de88e2498573ec8c15b04a95307a0e6667443241d9"
+            "path": "Data/Interface/RmlUi/themes/modern/base.rcss",
+            "size": 45075,
+            "sha256": "8535c38337b52691e58416c8e2f70d18fc6e4f2189945054675b4c640a58245f"
+        },
+        {
+            "path": "Main.exe",
+            "size": 36872192,
+            "sha256": "3ec48cf9f3b2b3c673ce3b62964ced0924b2becfb197ed6eda125f1ec3868348"
         }
     ]
 }
