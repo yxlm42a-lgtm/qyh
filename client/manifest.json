@@ -1,30 +1,15 @@
 {
-    "version": "1.1.7",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.7/ClientBeta-1.1.7.zip",
-    "sha256": "1d3140382867a7d0f5e5a3724a1a2d0b52fc574f6fdc1abeecf9545375d4320f",
-    "size": 880993623,
-    "notes": "POW怒气条界面版（服务端暂不发送POW数值包，用于验证客户端UI稳定）",
-    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.7/",
+    "version": "1.1.8",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.8/ClientBeta-1.1.8.zip",
+    "sha256": "4753f692e2863b1f44e23ff2bb6c118ee9937a3fa959370bece3cc40e8d4f35c",
+    "size": 880993636,
+    "notes": "修复POW怒气条导致加载闪退：重建WindowSystem窗口对象分配依赖；重新启用POW数值同步（击杀积攒、满100爆气伤害与动画、右下角怒气条）",
+    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.8/",
     "files": [
-        {
-            "path": "Data/Interface/RmlUi/main_frame.rml",
-            "size": 12786,
-            "sha256": "6d8abef71d9d88a77bb95b91dc2a5f7dca19c3125bce045cf21b0bf2d1c546a8"
-        },
-        {
-            "path": "Data/Interface/RmlUi/themes/legacy/base.rcss",
-            "size": 24987,
-            "sha256": "40376a49db33e00a10a0d1c0994732b4ed17fbf24599b8bfbebdafe83831da10"
-        },
-        {
-            "path": "Data/Interface/RmlUi/themes/modern/base.rcss",
-            "size": 45075,
-            "sha256": "8535c38337b52691e58416c8e2f70d18fc6e4f2189945054675b4c640a58245f"
-        },
         {
             "path": "Main.exe",
             "size": 36872192,
-            "sha256": "d96bb2007b4fb3a07e9ea1a79d0d74c37cd8af80ea7719cab08a971f54a22bfe"
+            "sha256": "3197620b6ba6aed9b582e7e604c59a37374b98944bc9b01641b80fda830a78ef"
         }
     ]
 }
