@@ -1,30 +1,30 @@
 {
-    "version": "1.1.5",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.5/ClientBeta-1.1.5.zip",
-    "sha256": "9da9b58298349b0d0472ea3e1720141f6c93c6d21971883976f229b13a336514",
-    "size": 880993623,
-    "notes": "新增 POW 怒气系统：击杀怪物积攒怒气（普通+1/BOSS+10），满100后下次攻击触发额外爆气伤害与爆气动画，右下角显示 POW 怒气条；全职业生效",
-    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.5/",
+    "version": "1.1.6",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.6/ClientBeta-1.1.6.zip",
+    "sha256": "f2da1fb9f9b7925c78d1dbfb5686d617dde15619bd0e220c1baa32ec429e154f",
+    "size": 880992939,
+    "notes": "回退1.1.5客户端改动，修复更新后在 loading 页面闪退无法进入游戏的问题；服务端 POW 机制保留",
+    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.6/",
     "files": [
         {
             "path": "Data/Interface/RmlUi/main_frame.rml",
-            "size": 12786,
-            "sha256": "6d8abef71d9d88a77bb95b91dc2a5f7dca19c3125bce045cf21b0bf2d1c546a8"
+            "size": 12448,
+            "sha256": "971dfc26d5b7b841f346c86757ceaa556e8056561ceaca2226949cd141305de9"
         },
         {
             "path": "Data/Interface/RmlUi/themes/legacy/base.rcss",
-            "size": 24987,
-            "sha256": "40376a49db33e00a10a0d1c0994732b4ed17fbf24599b8bfbebdafe83831da10"
+            "size": 24254,
+            "sha256": "2e8347f59bfa0d72e78f3834387b839a7d710b236c08af0b35f0a015c82c1a01"
         },
         {
             "path": "Data/Interface/RmlUi/themes/modern/base.rcss",
-            "size": 45075,
-            "sha256": "8535c38337b52691e58416c8e2f70d18fc6e4f2189945054675b4c640a58245f"
+            "size": 44342,
+            "sha256": "3edaca976a5fc733914e7451b6c52c1d0a2078286401830220dae2e773e61d9d"
         },
         {
             "path": "Main.exe",
-            "size": 36872192,
-            "sha256": "3ec48cf9f3b2b3c673ce3b62964ced0924b2becfb197ed6eda125f1ec3868348"
+            "size": 36871168,
+            "sha256": "8113e187f1d5871d0afcdf4d6a4c992c8ee888bf5f38dfb713897b7e94df839b"
         }
     ]
 }
