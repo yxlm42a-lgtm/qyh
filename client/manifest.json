@@ -1,15 +1,30 @@
 {
-    "version": "1.1.8",
-    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.8/ClientBeta-1.1.8.zip",
-    "sha256": "4753f692e2863b1f44e23ff2bb6c118ee9937a3fa959370bece3cc40e8d4f35c",
-    "size": 880993636,
-    "notes": "修复POW怒气条导致加载闪退：重建WindowSystem窗口对象分配依赖；重新启用POW数值同步（击杀积攒、满100爆气伤害与动画、右下角怒气条）",
-    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.8/",
+    "version": "1.1.9",
+    "url": "https://github.com/yxlm42a-lgtm/qyh/releases/download/1.1.9/ClientBeta-1.1.9.zip",
+    "sha256": "65b5dd549dd5110df9233fc7ef71b8327266e01083fba4dc49043521dece3f5f",
+    "size": 881007721,
+    "notes": "POW 技能充能、进度条动画、爆气光环与 POW! 渐变字体、伤害跳字优化",
+    "filesBaseUrl": "http://51.68.189.241:8090/client-files/1.1.9/",
     "files": [
         {
+            "path": "Data/Interface/RmlUi/main_frame.rml",
+            "size": 13765,
+            "sha256": "625b6e7c9431ee1facbe22ca11530dedb81e924e08b4f9abe74abeeafb1de3ce"
+        },
+        {
+            "path": "Data/Interface/RmlUi/themes/legacy/base.rcss",
+            "size": 26667,
+            "sha256": "3c67fd7c5c2210d990601fff04f99cfea38566675aa922b5ad21524a9eda5d51"
+        },
+        {
+            "path": "Data/Interface/RmlUi/themes/modern/base.rcss",
+            "size": 46755,
+            "sha256": "fd9a1460ebef06ec213bb113519f76d17e362c0679e269e0c141598113981823"
+        },
+        {
             "path": "Main.exe",
-            "size": 36872192,
-            "sha256": "3197620b6ba6aed9b582e7e604c59a37374b98944bc9b01641b80fda830a78ef"
+            "size": 36901376,
+            "sha256": "5636753379668c1388dc19957356b8aeebe426b9b9a3e0487b4d11febe072495"
         }
     ]
 }
